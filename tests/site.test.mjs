@@ -763,3 +763,14 @@ test('each name in an en-dash title can be found on its own', () => {
     for (const name of names) assert.ok(words.has(name), slug + ' needs ' + name);
   }
 });
+
+test('the index pairs each title with its own primary subject and optional summary', async () => {
+  const { bySlug, subjects } = await import('../lib/subjects.mjs');
+  const html = pages[0][1];
+  assert.match(html, /<input type="checkbox">Show summaries/);
+  for (const result of results) {
+    const row = html.split(`href="${result.slug}/">`)[1].split('</a>')[0];
+    assert.ok(row.includes(`d="${new Map(subjects).get(bySlug[result.slug][0])}"`), result.slug);
+    assert.ok(row.includes(`<span class="result-summary">${mathChars(result.description)}</span>`), result.slug);
+  }
+});
