@@ -21,7 +21,7 @@
     <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
     <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261009-reading-folio">
     <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261105-math3">
-    <link rel="stylesheet" href="../assets/styles.css?v=20261225-figures">
+    <link rel="stylesheet" href="../assets/styles.css?v=20261225-neighbours">
     <script src="https://jehlp.net/site-theme/v2/components.js?v=20261105-math3" defer></script>
   </head>
   <body data-site-tone="blue">
@@ -38,7 +38,7 @@
 <p>A search is not enough. A computer can try numbers one after another, and it will find a solution if one exists. But if no solution exists, the search runs forever, and you never learn that the answer is no.</p>
 <p>In 1970, mathematicians proved that no method exists for whole numbers. The reason is surprising. Any computer program can be turned into an equation that has a whole-number solution exactly when the program eventually stops. Alan Turing had proved that no program can always tell if another program stops. So no program can settle all equations.</p>
 <p>This does not mean that a single equation has no answer. Each one has a definite answer, and special tricks solve many of them. It means that no single method gets all of them right.</p>
-<figure class="ai-math-side">
+<div class="ai-math-margin"><figure class="ai-math-side">
 <div class="table-scroll" data-scroll-region aria-label="Example equations with whole-number and fraction solutions">
 <table class="ui-table">
 <thead><tr><th scope="col">Equation</th><th scope="col">Whole numbers</th><th scope="col">Fractions</th></tr></thead>
@@ -51,6 +51,12 @@
 </table>
 </div>
 </figure>
+<nav class="ai-math-more" data-pagefind-ignore aria-label="More in number theory">
+    <strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4 4 20M15 4l-3 16M2 10l18-2M1 16l18-2"/></svg>More in number theory</strong>
+    <a href="../quasi-riemann-hypothesis/"><span>Quasi-Riemann Hypothesis</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../z-diophantine-in-q/"><span><span class="ui-math-char">ℤ</span> is Diophantine in <span class="ui-math-char">ℚ</span></span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../ehrhart-volume/"><span>Ehrhart Volume Conjecture</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+  </nav></div>
 <p>The new result asks the same question for fractions. Fractions change the answers, as the table shows. The equation <math><mrow><mn>2</mn><mi>x</mi><mo>=</mo><mn>1</mn></mrow></math> has no whole-number solution, but it has the fraction <span class="ai-math-nobreak"><math><mrow><mi>x</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>2</mn></mrow></math>.</span></p>
 <p>Fraction solutions can also be enormous. For <span class="ai-math-nobreak"><math><mrow><msup><mi>y</mi><mn class="tml-sml-pad">2</mn></msup><mo>=</mo><msup><mi>x</mi><mn class="tml-sml-pad">3</mn></msup><mo>+</mo><mn>877</mn><mi>x</mi></mrow></math>,</span> take the simplest solution with <math><mi>x</mi></math> not zero. The top number of the fraction <math><mi>x</mi></math> has 42 digits. So a search can miss an answer for a very long time.</p>
 <p>The 1970 argument does not transfer directly, because its equations need whole-number solutions. A fraction that solves the equation says nothing about the program. So the question for fractions stayed open for decades.</p>

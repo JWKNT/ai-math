@@ -736,3 +736,17 @@ test('subject previews reuse the exact diagram or table from each explanation', 
     assert.doesNotMatch(item, /data-scroll-region|<figcaption/);
   }
 });
+
+test('each margin links to three distinct explanations in its primary subject', async () => {
+  const { bySlug } = await import('../lib/subjects.mjs');
+  for (const { slug } of results) {
+    const more = articleOf(slug).split('<nav class="ai-math-more"')[1].split('</nav>')[0];
+    const links = [...more.matchAll(/href="\.\.\/([^/]+)\/"/g)].map(m => m[1]);
+    assert.equal(links.length, 3, slug);
+    assert.equal(new Set(links).size, 3, slug);
+    for (const id of links) {
+      assert.notEqual(id, slug);
+      assert.ok(bySlug[id].includes(bySlug[slug][0]) && pageOf(id), id);
+    }
+  }
+});
