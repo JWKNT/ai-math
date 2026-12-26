@@ -42,7 +42,7 @@
   {
     "slug": "navier-stokes",
     "title": "Navier–Stokes",
-    "description": "Whether the equations of fluid motion can produce infinite speed in finite time."
+    "description": "How a force acting for a limited time can drive the speed in the fluid equations of Navier and Stokes to infinity."
   },
   {
     "slug": "hadamard-matrices",
@@ -77,7 +77,7 @@
   {
     "slug": "erdos-sos",
     "title": "Erdős–Sós Conjecture",
-    "description": "How large an average degree forces a graph to contain every tree of a given size."
+    "description": "The conjecture of Erdős and Sós gives the average degree that forces a graph to contain every tree of a given size."
   },
   {
     "slug": "cycle-double-cover",
@@ -147,7 +147,7 @@
   {
     "slug": "erdos-mollin-walsh",
     "title": "Erdős–Mollin–Walsh Conjecture",
-    "description": "How far apart three equally spaced powerful numbers must be."
+    "description": "Erdős, Mollin and Walsh asked whether three consecutive numbers can all be powerful. What happens if the gap is two?"
   },
   {
     "slug": "schanuels-conjecture",
@@ -162,7 +162,7 @@
   {
     "slug": "nagell-ljunggren-equation",
     "title": "Nagell–Ljunggren Equation",
-    "description": "When a number written with only ones can be a whole number raised to a power."
+    "description": "The equation named after Nagell and Ljunggren asks when a string of ones in some base gives a perfect power."
   },
   {
     "slug": "signed-catalan-equation",
@@ -222,7 +222,7 @@
   {
     "slug": "erdos-hajnal-paths",
     "title": "Erdős–Hajnal for Paths",
-    "description": "Why ruling out a row of friends forces a large group of mutual friends or strangers."
+    "description": "What the conjecture of Erdős and Hajnal predicts about mutual friends and strangers when a graph excludes a given induced path."
   },
   {
     "slug": "birch-swinnerton-dyer",
@@ -232,7 +232,7 @@
   {
     "slug": "tate-shafarevich",
     "title": "Tate–Shafarevich Groups",
-    "description": "Why an equation can pass every local test and still lack a solution in fractions."
+    "description": "How the group named after Tate and Shafarevich records equations that pass every local test but have no solution in fractions."
   },
   {
     "slug": "elliptic-curve-zeros",
@@ -247,7 +247,7 @@
   {
     "slug": "strong-bombieri-lang",
     "title": "Strong Bombieri–Lang Conjecture",
-    "description": "How an exceptional set can contain all but finitely many points with fraction coordinates."
+    "description": "Why the strong conjecture of Bombieri and Lang requires one exceptional set to work over many systems of numbers."
   },
   {
     "slug": "hawking-page-transition",

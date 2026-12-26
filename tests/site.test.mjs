@@ -753,3 +753,13 @@ test('the margins connect the zeta, curve and sphere articles to companion resul
     assert.ok(more.includes(`href="../${companion}/"`), slug);
   }
 });
+
+// Pagefind joins names across an en dash. The public crawler also indexes
+// the description and the article, so give each name a separate spelling.
+test('each name in an en-dash title can be found on its own', () => {
+  for (const { slug, title, description } of results) {
+    const names = title.match(/\p{L}+(?:–\p{L}+)+/u)?.[0].split('–') ?? [];
+    const words = new Set((description + ' ' + plain(bodies[slug])).match(/[\p{L}–]+/gu));
+    for (const name of names) assert.ok(words.has(name), slug + ' needs ' + name);
+  }
+});
