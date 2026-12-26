@@ -1,0 +1,15 @@
+<p>Seat five people around a table. Each knows the two people sitting next to them and nobody else at the table. Start anywhere and go around the table once. Each step takes you from one person to a friend.</p>
+<p>Now try putting those five people in a row. We want each pair of neighbors in the row to know each other. We also want every other pair to be strangers. The two people at the ends will spoil the plan if they know each other.</p>
+<figure class="ai-math-side">
+{{fig:geom-path}}
+<figcaption>The row keeps four friendships. The fifth friendship, between the two ends, prevents the five people from forming an induced path.</figcaption>
+</figure>
+<p>A <dfn>graph</dfn> is a set of dots, called vertices, joined by lines, called edges. Each person gives one dot. Join two dots if the people know each other. Here friendship goes both ways.</p>
+<p>A <dfn>path</dfn> is a row of different dots with an edge between each consecutive pair. For an <dfn>induced path</dfn>, these must be the only edges joining dots in the row. Edges to dots outside the row do not matter.</p>
+<p>The five people form a path in their seating order. But each of the five dots has two neighbors among the five. An end of an induced path would have only one. Leave one person out, and the remaining four do form an induced path.</p>
+<p>There are two other groups to look for in a graph. In a <dfn>clique</dfn>, every pair knows each other. In an <dfn>independent set</dfn>, every pair consists of strangers. We can find a pair of each kind at the table.</p>
+<p>We cannot find a group of three of either kind. Each person’s two neighbors are strangers to each other, so the three cannot form a clique. Each person’s two strangers sit next to one another, so the three cannot form an independent set.</p>
+<p>Now choose a row length in advance and consider graphs of any size with no induced path of that length. The <dfn>Erdős–Hajnal conjecture</dfn> for paths predicts a minimum size for the larger of the two kinds of groups.</p>
+<p>Call the total number of dots \(n\). Let \(s\) be the size of the largest group that consists entirely of friends or entirely of strangers. The prediction is that some positive whole number \(b\) makes \(s^b\) at least \(n\) for every such graph. The same \(b\) must work however large the graph gets.</p>
+<p>For the five-person table, \(s=2\). Squaring gives \(2^2=4\), too small to reach 5. Cubing gives \(2^3=8\), enough for this table. That calculation alone cannot tell us whether cubing works for every graph that excludes a five-person row.</p>
+<p><a href="https://arxiv.org/abs/2610.24887">Tung Nguyen proved the prediction</a> for every choice of row length. The number \(b\) can depend on that choice. <a href="https://github.com/google-deepmind/superhuman/blob/main/FutureMath/Erdos-Hajnal/Erdos_Hajnal.pdf">Google reports a separate proof</a> from its Cogentic system using Gemini. The team credits Nguyen with the first solution.</p>

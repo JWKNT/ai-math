@@ -21,7 +21,7 @@
     <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
     <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261009-reading-folio">
     <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261105-math3">
-    <link rel="stylesheet" href="../assets/styles.css?v=20261225-neighbours">
+    <link rel="stylesheet" href="../assets/styles.css?v=20261225-research">
     <script src="https://jehlp.net/site-theme/v2/components.js?v=20261105-math3" defer></script>
   </head>
   <body data-site-tone="blue">
@@ -36,7 +36,7 @@
 <p>Here is a kind of game. A referee sends a question to each of two players, Alice and Bob. They answer without talking to each other, and a fixed rule decides if they win. They can agree on a plan before the game starts. The <dfn>value</dfn> of the game is their best chance of winning, with the best possible plan.</p>
 <p>Here is a famous example, the CHSH game. The referee sends each player a random bit, 0 or 1. Each player answers with a bit. If both questions were 1, their answers must differ to win. Otherwise their answers must match.</p>
 <p>The simple plan is to always answer 0. This wins unless both questions were 1, so it wins 3 times out of 4. No ordinary plan does better. But players can share <dfn>entangled</dfn> particles, whose measurement results are linked in a way that ordinary plans cannot copy. This lets them win about 85.4% of the time, still with no messages.</p>
-<p>Now play many rounds at once. The referee sends all the questions together, the players send all their answers together, and they must win every round. This is <dfn>parallel repetition</dfn>. With a value of <math><mrow><mn>3</mn><mi>/</mi><mn>4</mn></mrow></math> for one round, you might expect <span class="ai-math-nobreak"><math><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mi>/</mi><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>10</mn></msup></math>,</span> about 5.6%, for ten rounds.</p>
+<p>Now play many rounds at once. The referee chooses each round’s questions independently of the other rounds. The referee sends all the questions together, the players send all their answers together, and they must win every round. This is <dfn>parallel repetition</dfn>. With a value of <math><mrow><mn>3</mn><mi>/</mi><mn>4</mn></mrow></math> for one round, you might expect <span class="ai-math-nobreak"><math><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mi>/</mi><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>10</mn></msup></math>,</span> about 5.6%, for ten rounds.</p>
 <p>That expectation is wrong in general. A player's answer in one round can depend on the questions in other rounds. The table shows this effect in a game by Uriel Feige.</p>
 <div class="ai-math-margin"><figure class="ai-math-side">
 <div class="table-scroll" data-scroll-region aria-label="A plan for two rounds of Feige's game">
@@ -52,13 +52,13 @@
 </figure>
 <nav class="ai-math-more" data-pagefind-ignore aria-label="More in physics">
     <strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5q4-4 9 7t9 7M3 19q4 4 9-7t9-7M2 12h20"/></svg>More in physics</strong>
-    <a href="../aaronson-ambainis/"><span>Aaronson–Ambainis Conjecture</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
-<a href="../navier-stokes/"><span>Navier–Stokes</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
-<a href="../nine-loop-amplitude/"><span>Nine-Loop Amplitude</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+    <a href="../spinless-modular-bootstrap/"><span>Spinless Modular Bootstrap</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../aaronson-ambainis/"><span>Aaronson–Ambainis Conjecture</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../hawking-page-transition/"><span>Hawking–Page Transition</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
   </nav></div>
 <p>In Feige's game, each player gets a random bit, then names a player and a bit. They win if they name the same player and that player's real bit. One round has value <span class="ai-math-nobreak"><math><mrow><mn>1</mn><mi>/</mi><mn>2</mn></mrow></math>.</span> In the plan shown, Alice always answers with <span class="ai-math-nobreak"><math><msub><mi>x</mi><mn>1</mn></msub></math>,</span> and Bob always answers with <span class="ai-math-nobreak"><math><msub><mi>y</mi><mn>2</mn></msub></math>.</span> They win both rounds exactly when <math><msub><mi>x</mi><mn>1</mn></msub></math> and <math><msub><mi>y</mi><mn>2</mn></msub></math> are equal, so two rounds also have value <span class="ai-math-nobreak"><math><mrow><mn>1</mn><mi>/</mi><mn>2</mn></mrow></math>,</span> and not <span class="ai-math-nobreak"><math><mrow><mn>1</mn><mi>/</mi><mn>4</mn></mrow></math>.</span></p>
-<p>Still, the chance must fall eventually. Ran Raz proved that, for ordinary plans, the value falls <dfn>exponentially</dfn> if one round has a value below 1. This means that each extra round cuts the chance by about the same fraction. For entangled players, the known results were weaker, with only a slower fall in general.</p>
-<p><a href="https://openai.com/index/ten-advances-in-mathematics/">OpenAI reports</a> a proof for entangled players and every finite two-player game. If the best chance in one round is below 100%, the chance of winning all <math><mi>n</mi></math> rounds falls exponentially. The exact rate depends on the gap below 100% and on the number of possible answers. <a href="https://arxiv.org/abs/2610.21410">Later work</a> improves the rate.</p>
+<p>Still, the chance must fall eventually. Ran Raz proved that, for ordinary plans, the value falls <dfn>exponentially</dfn> if one round has a value below 1. This means that the chance stays below a limit that shrinks by a fixed fraction for each extra round. The chance itself can stay the same for two successive rounds, as in Feige’s game. For entangled players, the known results were weaker, with only a slower fall in general.</p>
+<p><a href="https://openai.com/index/ten-advances-in-mathematics/">OpenAI reports</a> a proof for entangled players and every finite two-player game. If the best chance in one round is below 100%, the chance of winning all <math><mi>n</mi></math> rounds falls exponentially. The guaranteed rate depends on the gap below 100% and on the number of possible answers. <a href="https://arxiv.org/abs/2610.21410">Rahul Jain gives another proof</a> of a stronger estimate due to Song.</p>
 <p>Repeating a test is the standard way to catch cheaters. A cheater who can pass one round with some chance must now pass every round. This result says that the method still works when the cheaters share entanglement.</p>
       </article>
     </main>

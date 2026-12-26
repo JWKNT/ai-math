@@ -1,0 +1,15 @@
+<p>Start at one corner of a cube. To reach the opposite corner, you can move along any edge, but each edge costs one step. A diagonal across a square face is off limits.</p>
+<p>Give each corner three numbers. Use 0 for left and 1 for right, 0 for front and 1 for back, 0 for bottom and 1 for top. One step changes exactly one number.</p>
+<figure class="ai-math-side">
+{{fig:geom-cube}}
+<figcaption>The blue route goes right, up and back. Every route to the opposite corner must make all three changes.</figcaption>
+</figure>
+<p>From \((0,0,0)\), go right to \((1,0,0)\), up to \((1,0,1)\) and back to \((1,1,1)\). That takes three steps. Two steps could change at most two numbers. So three is the shortest possible trip between these corners.</p>
+<p>Try a different pair. Corners on the same square face differ in at most two places, so two steps suffice. To measure how hard it can be to get around the cube, take the longest of all the shortest trips.</p>
+<p>A <dfn>graph</dfn> is a set of dots, called vertices, joined by lines, called edges. Here the dots are the eight corners of the cube, and the lines are its twelve edges. The length of that longest shortest trip is the <dfn>diameter</dfn> of the graph. The cube has diameter 3.</p>
+<p>The same question makes sense for any <dfn>convex polytope</dfn>. Start with a finite collection of points. Take the smallest shape that contains those points and includes the whole straight segment between any two points in the shape. A triangle, a square and a cube are examples.</p>
+<p>In three dimensions, a point is a list of three numbers. Adding another dimension gives us a fourth number. The <dfn>facets</dfn> of a polytope are its flat sides, each with one fewer dimension than the whole shape. A square has four facets, its edges. A cube has six, its square faces.</p>
+<p>The question is how much the number of facets tells us about the diameter. A <dfn>polynomial</dfn> is a formula that only adds and multiplies numbers and variables. With \(n\) facets, one possible guess for a limit is \(n^2\). A looser guess is \(n^3\). For the cube these give 36 and 216, both far above 3.</p>
+<p>The <dfn>polynomial Hirsch conjecture</dfn> asks for a single polynomial that works as a limit for every convex polytope. The number of dimensions can grow along with the number of facets.</p>
+<p><a href="https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf">OpenAI reports a family of polytopes</a> that defeats every such guess. Pick any positive whole number \(k\). For every sufficiently large \(n\), the family has a shape with \(n\) facets and diameter greater than \(n^k\).</p>
+<p>OpenAI also states a <a href="https://github.com/openai/math/blob/main/lean/docs/380.md">stronger result</a> in Lean, a computer program that checks each step of a proof. Allow a step to cross any flat two-dimensional face, even between corners that share no edge. This shortcut cuts the cube’s diameter to 2. Even with these shortcuts, each proposed polynomial limit still fails on some polytopes.</p>

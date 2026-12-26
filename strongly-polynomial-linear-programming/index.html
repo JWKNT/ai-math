@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Two inks and two shades of green explain the difference between counting constraints and counting digits.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Strongly Polynomial Linear Programming">
+    <meta property="og:description" content="Two inks and two shades of green explain the difference between counting constraints and counting digits.">
+    <meta property="og:url" content="https://jehlp.net/ai-math/strongly-polynomial-linear-programming/">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/ai-math.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The AI Math Results symbol">
+    <meta name="twitter:card" content="summary">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/ai-math/strongly-polynomial-linear-programming/">
+    <title>Strongly Polynomial Linear Programming · AI Math Results · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/ai-math.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261009-reading-folio">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261105-math3">
+    <link rel="stylesheet" href="../assets/styles.css?v=20261225-research">
+    <script src="https://jehlp.net/site-theme/v2/components.js?v=20261105-math3" defer></script>
+  </head>
+  <body data-site-tone="blue">
+    <a class="skip-link" href="#explainer">Skip to the explanation</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/ai-math.png" width="32" height="32" alt=""><span class="site-title">AI Math Results</span></div>
+      <nav aria-label="Site links"><a href="../">All results</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="explainer" class="ai-math-shell" tabindex="-1">
+      <article class="prose ai-math-article">
+        <h1>Strongly Polynomial Linear Programming</h1>
+<p>A printer has 8 litres of yellow ink and 9 litres of blue ink. It sells two shades of green. A batch of dark green uses 1 litre of yellow and 3 of blue. A batch of light green uses 2 litres of yellow and 1 of blue. The printer can mix any fraction of a batch.</p>
+<p>Let <math><mi>x</mi></math> count dark batches and <math><mi>y</mi></math> count light batches. A <dfn>constraint</dfn> is a rule that the amounts must obey. Four constraints apply. Neither amount can be negative, and the printer must have enough ink of each colour. The sign <math><mo lspace="0em" rspace="0em">≤</mo></math> means at most, and <math><mo lspace="0em" rspace="0em">≥</mo></math> means at least.</p>
+<div class="ui-equation" data-scroll-region data-scroll-noun="of the formula" aria-label="Formula"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>x</mi><mo>≥</mo><mn>0</mn><mo separator="true">,</mo><mspace width="2em"></mspace><mi>y</mi><mo>≥</mo><mn>0</mn><mo separator="true">,</mo><mspace width="2em"></mspace><mi>x</mi><mo>+</mo><mn>2</mn><mi>y</mi><mo>≤</mo><mn>8</mn><mo separator="true">,</mo><mspace width="2em"></mspace><mn>3</mn><mi>x</mi><mo>+</mo><mi>y</mi><mo>≤</mo><mn>9</mn></mrow></math></div>
+<div class="ai-math-margin"><figure class="ai-math-side">
+<svg viewBox="0 0 352 278" role="img" aria-label="A grid of dark and light batches. The shaded region has corners at zero, 3 dark, 4 light, and the best mixture of 2 dark and 3 light." preserveAspectRatio="xMinYMin meet"><polygon class="fig-band" points="42,233 210,233 154,89 42,41"/><line class="fig-line" x1="42" y1="233" x2="42" y2="41"/><text class="fig-label" x="42" y="250" text-anchor="middle">0</text><line class="fig-line" x1="42" y1="233" x2="322" y2="233"/><line class="fig-guide" x1="98" y1="233" x2="98" y2="41"/><text class="fig-label" x="98" y="250" text-anchor="middle">1</text><line class="fig-guide" x1="42" y1="185" x2="322" y2="185"/><text class="fig-label" x="30" y="190" text-anchor="middle">1</text><line class="fig-guide" x1="154" y1="233" x2="154" y2="41"/><text class="fig-label" x="154" y="250" text-anchor="middle">2</text><line class="fig-guide" x1="42" y1="137" x2="322" y2="137"/><text class="fig-label" x="30" y="142" text-anchor="middle">2</text><line class="fig-guide" x1="210" y1="233" x2="210" y2="41"/><text class="fig-label" x="210" y="250" text-anchor="middle">3</text><line class="fig-guide" x1="42" y1="89" x2="322" y2="89"/><text class="fig-label" x="30" y="94" text-anchor="middle">3</text><line class="fig-guide" x1="266" y1="233" x2="266" y2="41"/><text class="fig-label" x="266" y="250" text-anchor="middle">4</text><line class="fig-guide" x1="42" y1="41" x2="322" y2="41"/><text class="fig-label" x="30" y="46" text-anchor="middle">4</text><line class="fig-guide" x1="322" y1="233" x2="322" y2="41"/><text class="fig-label" x="322" y="250" text-anchor="middle">5</text><text class="fig-label" x="42" y="17" text-anchor="start">Light batches</text><text class="fig-label" x="322" y="270" text-anchor="end">Dark batches</text><line class="fig-line" x1="42" y1="41" x2="322" y2="161"/><line class="fig-line" x1="135.33333333333334" y1="41" x2="210" y2="233"/><circle class="fig-dot" cx="42" cy="233" r="4"/><circle class="fig-dot" cx="210" cy="233" r="4"/><circle class="fig-dot-accent" cx="154" cy="89" r="4"/><circle class="fig-dot" cx="42" cy="41" r="4"/><text class="fig-note-accent" x="166" y="79" text-anchor="start">2 dark, 3 light</text></svg>
+<figcaption>Every point in the shaded region, including its edges, uses only the available ink. The point where both ink limits meet gives the largest sale.</figcaption>
+</figure>
+<nav class="ai-math-more" data-pagefind-ignore aria-label="More in computation">
+    <strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h5v14H2zM12 5v14M10 19h4M10 7l2-2M17 5h5v14h-5z"/></svg>More in computation</strong>
+    <a href="../subquadratic-3sum/"><span>Subquadratic 3SUM</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../unique-games/"><span>Unique Games Conjecture</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../vp-and-vnp/"><span>VP and VNP</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+  </nav></div>
+<p>Each constraint cuts the grid along a straight line. For example, <math><mrow><mi>x</mi><mo>+</mo><mn>2</mn><mi>y</mi><mo>=</mo><mn>8</mn></mrow></math> marks all the mixtures that use exactly 8 litres of yellow. The printer can also use less.</p>
+<p>Suppose the printer gets £4 per dark batch and £3 per light batch. The aim is to make <math><mrow><mn>4</mn><mi>x</mi><mo>+</mo><mn>3</mn><mi>y</mi></mrow></math> as large as possible. With dark green alone, 3 batches use all the blue ink and bring in £12. With light green alone, 4 batches use all the yellow ink and also bring in £12.</p>
+<p>With 2 dark batches and 3 light ones, the printer uses <math><mrow><mn>2</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>8</mn></mrow></math> litres of yellow and <math><mrow><mn>6</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>9</mn></mrow></math> of blue. The sale brings in <math><mrow><mn>4</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>3</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>17</mn></mrow></math> pounds. Adding the two ink limits gives <span class="ai-math-nobreak"><math><mrow><mn>4</mn><mi>x</mi><mo>+</mo><mn>3</mn><mi>y</mi><mo>≤</mo><mn>17</mn></mrow></math>.</span> So no mixture earns more.</p>
+<p>This is <dfn>linear programming</dfn>. Each quantity in a rule or in the aim is a sum of variables times fixed numbers. That is what linear means here. This example has a best answer. In other problems the rules can conflict, or they can allow the sale to grow without limit.</p>
+<p>A <dfn>polynomial</dfn> is a formula that only adds and multiplies numbers and variables. To describe the size of this problem, count the variables and the constraints. The printer has 2 variables and 4 constraints.</p>
+<p>Changing units from litres to microlitres multiplies the ink quantities by a million. The problem still has 2 variables and 4 constraints. A <dfn>strongly polynomial</dfn> method has one polynomial in these two counts that limits its work, however many digits the amounts contain.</p>
+<p>Each exact arithmetic operation or comparison counts as one step, even on very long numbers. The method must also count the work to direct the calculation. For input fractions, a second rule limits the number of binary digits, zeros and ones, in each intermediate fraction. This limit can depend on the full length of the input, but only through a polynomial.</p>
+<p><a href="https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf">OpenAI reports that its model found a strongly polynomial method</a> for general linear programming. The inputs can include any number on the number line. The method gives evidence for its answer in all three cases. <a href="https://github.com/openai/math/blob/main/lean/docs/380.md">The accompanying proof in Lean</a>, a computer program that checks each step of a proof, covers data given as fractions. It requires at least one variable and one constraint.</p>
+<p>A polynomial can still give a very large limit. For <math><mi>n</mi></math> variables and <math><mi>m</mi></math> constraints, <a href="https://arxiv.org/abs/2612.15390">Yanyi Li, Jinqi Tang and Cong Fang report</a> a limit of a fixed multiple of <span class="ai-math-nobreak"><math><mrow><mi>n</mi><msup><mi>m</mi><mn>2</mn></msup><mo>+</mo><msup><mi>m</mi><mn>50</mn></msup></mrow></math>.</span> Even the term <math><msup><mn>4</mn><mn>50</mn></msup></math> alone has 31 digits. This estimate does not predict the actual number of steps for the printer.</p>
+      </article>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A line on a grid stays fixed as a set under a simple rule. A counterexample on endless lists has only the two unavoidable closed invariant subspaces.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Invariant Subspace Problem">
+    <meta property="og:description" content="A line on a grid stays fixed as a set under a simple rule. A counterexample on endless lists has only the two unavoidable closed invariant subspaces.">
+    <meta property="og:url" content="https://jehlp.net/ai-math/invariant-subspace-problem/">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/ai-math.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The AI Math Results symbol">
+    <meta name="twitter:card" content="summary">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/ai-math/invariant-subspace-problem/">
+    <title>Invariant Subspace Problem · AI Math Results · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/ai-math.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261009-reading-folio">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261105-math3">
+    <link rel="stylesheet" href="../assets/styles.css?v=20261225-research">
+    <script src="https://jehlp.net/site-theme/v2/components.js?v=20261105-math3" defer></script>
+  </head>
+  <body data-site-tone="blue">
+    <a class="skip-link" href="#explainer">Skip to the explanation</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/ai-math.png" width="32" height="32" alt=""><span class="site-title">AI Math Results</span></div>
+      <nav aria-label="Site links"><a href="../">All results</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="explainer" class="ai-math-shell" tabindex="-1">
+      <article class="prose ai-math-article">
+        <h1>Invariant Subspace Problem</h1>
+<p>Take a point <math><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo separator="true">,</mo><mi>y</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></math> on a grid. Swap its two coordinates and double both. The point <math><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1,0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></math> goes to <span class="ai-math-nobreak"><math><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0,2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></math>,</span> and <math><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0,2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></math> goes to <span class="ai-math-nobreak"><math><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4,0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></math>.</span> A point on the horizontal axis can leave that axis in one step.</p>
+<p>The diagonal line <math><mrow><mi>y</mi><mo>=</mo><mi>x</mi></mrow></math> behaves differently. Every point on it stays on it. For instance, <math><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1,1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></math> goes to <span class="ai-math-nobreak"><math><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2,2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></math>,</span> then to <span class="ai-math-nobreak"><math><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4,4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></math>.</span> The line is <dfn>invariant</dfn> under the rule. This means that the rule sends every point of the line to a point of the same line.</p>
+<div class="ai-math-margin"><figure class="ai-math-side">
+<svg viewBox="0 0 352 282" role="img" aria-label="The points 1,1 and 2,2 and 4,4 all lie on the diagonal. The points 1,0 and 0,2 and 4,0 lie on alternating axes." preserveAspectRatio="xMinYMin meet"><line class="fig-line" x1="58" y1="254" x2="58" y2="26"/><line class="fig-line" x1="58" y1="254" x2="286" y2="254"/><text class="fig-label" x="58" y="273" text-anchor="middle">0</text><line class="fig-guide" x1="115" y1="254" x2="115" y2="26"/><line class="fig-guide" x1="58" y1="197" x2="286" y2="197"/><text class="fig-label" x="115" y="273" text-anchor="middle">1</text><text class="fig-label" x="44" y="202" text-anchor="middle">1</text><line class="fig-guide" x1="172" y1="254" x2="172" y2="26"/><line class="fig-guide" x1="58" y1="140" x2="286" y2="140"/><text class="fig-label" x="172" y="273" text-anchor="middle">2</text><text class="fig-label" x="44" y="145" text-anchor="middle">2</text><line class="fig-guide" x1="229" y1="254" x2="229" y2="26"/><line class="fig-guide" x1="58" y1="83" x2="286" y2="83"/><text class="fig-label" x="229" y="273" text-anchor="middle">3</text><text class="fig-label" x="44" y="88" text-anchor="middle">3</text><line class="fig-guide" x1="286" y1="254" x2="286" y2="26"/><line class="fig-guide" x1="58" y1="26" x2="286" y2="26"/><text class="fig-label" x="286" y="273" text-anchor="middle">4</text><text class="fig-label" x="44" y="31" text-anchor="middle">4</text><line class="fig-accent" x1="58" y1="254" x2="286" y2="26"/><circle class="fig-dot" cx="115" cy="254" r="4"/><circle class="fig-dot" cx="58" cy="140" r="4"/><circle class="fig-dot" cx="286" cy="254" r="4"/><circle class="fig-dot-accent" cx="115" cy="197" r="4"/><circle class="fig-dot-accent" cx="172" cy="140" r="4"/><circle class="fig-dot-accent" cx="286" cy="26" r="4"/></svg>
+<figcaption>The blue points stay on the diagonal. The other points alternate between the two axes.</figcaption>
+</figure>
+<nav class="ai-math-more" data-pagefind-ignore aria-label="More in analysis">
+    <strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 15C5 15 6 4 9 4s3 16 6 16 4-10 7-10M2 12h20"/></svg>More in analysis</strong>
+    <a href="../kakeya-conjecture/"><span>Kakeya Conjecture in All Dimensions</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../navier-stokes/"><span>Navier–Stokes</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../odd-zeta-values/"><span>Odd Zeta Values</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+  </nav></div>
+<p>A rule that sends points of a space to points of that space is an <dfn>operator</dfn>. To add two points, add their matching coordinates. To multiply a point by a number, multiply each coordinate by that number.</p>
+<p>An operator is <dfn>linear</dfn> if it respects both operations. For example, applying the rule to a sum gives the same answer as applying it to each point and adding the results. Applying it to a multiple of a point gives that multiple of the answer. The rule that swaps and doubles has both properties.</p>
+<p>A <dfn>subspace</dfn> contains the zero point and includes all sums and multiples of its points. The diagonal line is a subspace. A subspace is <dfn>closed</dfn> if it contains every point that its points can approach as closely as desired. The diagonal also passes this test.</p>
+<p>The invariant subspace problem concerns a space where each point is an endless list of numbers. A <dfn>complex number</dfn> has the form <span class="ai-math-nobreak"><math><mrow><mi>a</mi><mo>+</mo><mi>b</mi><mi>i</mi></mrow></math>,</span> where <span class="ai-math-nobreak"><math><mrow><msup><mi>i</mi><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow></math>.</span> It is a point on a flat map, with <math><mi>a</mi></math> across and <math><mi>b</mi></math> up. Its length is <span class="ai-math-nobreak"><math><msqrt><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></msqrt></math>.</span> Each entry in the list can be a complex number.</p>
+<p>Square the lengths of the entries and add them. The list belongs to the space if this sum stays finite. Here a multiple can use any complex number. The square root of the sum gives the length of the whole list. The distance between two lists is the length of their difference.</p>
+<p>Mathematicians call this space <span class="ai-math-nobreak"><math><msup><mi>ℓ</mi><mn>2</mn></msup></math>,</span> pronounced “ell squared”. It is an example of a Hilbert space.</p>
+<p>The list <math><mrow><mn>3,4,0,0</mn><mo separator="true">,</mo><mi>…</mi></mrow></math> has length <span class="ai-math-nobreak"><math><mrow><msqrt><mrow><mn>9</mn><mo>+</mo><mn>16</mn></mrow></msqrt><mo>=</mo><mn>5</mn></mrow></math>.</span> A list of all ones has no finite length.</p>
+<p>An operator is <dfn>bounded</dfn> if one fixed multiple of the input length always limits the output length. For example, putting a zero at the front shifts every entry one place and preserves the length.</p>
+<p>For that shift, the lists that start with zero form a closed invariant subspace. It contains more than the zero list and less than the entire space. The problem asks whether every bounded linear operator on this space has such a subspace.</p>
+<p><a href="https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf">A paper by Claude, an AI model at Anthropic, gives a counterexample</a>. For this operator the only closed invariant subspaces are the zero list alone and the entire space. <a href="https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces">Anthropic researchers</a> report that they checked the argument. <a href="https://arxiv.org/abs/2612.21477">Terence Tao gives a separate explanation</a> of the construction.</p>
+      </article>
+    </main>
+  </body>
+</html>

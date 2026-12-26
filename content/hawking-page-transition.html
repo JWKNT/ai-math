@@ -1,0 +1,15 @@
+<p>Heat a system a little at a time. Its temperature can change smoothly while another measurement jumps. When ice melts, for example, liquid water takes up less space than the same mass of ice at ordinary pressure.</p>
+<p>Physicists study a similar jump in a model of gravity. The model uses a curved space with a boundary that acts like a reflecting wall. Light can travel out and return. Heat stays in the system. This setting is called <dfn>anti-de Sitter space</dfn>.</p>
+<p>At low temperatures, a hot gas is the preferred state. At high temperatures, a large black hole is preferred. A black hole has a boundary from inside which even light cannot escape. Stephen Hawking and Don Page found that the change from one state to the other is abrupt.</p>
+<figure class="ai-math-side">
+{{fig:phase-switch}}
+<figcaption>In the example, the lowest point moves from 0 to 1. At the middle temperature both positions give the same minimum.</figcaption>
+</figure>
+<p>Here is a small example of the arithmetic behind a jump. Give each position \(x\) from 0 to 1 a score. The system chooses a position with the lowest score. Let \(a\) be a number that falls as we heat the system.</p>
+\[ \text{score}=a x^2-2x^4+x^6 \]
+<p>At \(x=0\) the score is always 0. At \(x=1\) it is \(a-1\). For \(a=1.1\), the two scores are 0 and 0.1. At \(a=1\), both are 0. For \(a=0.9\), the second score drops to \(-0.1\).</p>
+<p>Look at the tie more closely. When \(a=1\), the score is \(x^2(1-x^2)^2\). At \(x=1/2\), it is \(9/64\). Every position strictly between the two ends has a positive score. The preferred position jumps across this whole interval as \(a\) passes through 1.</p>
+<p>The physics calculation has a different formula. The system has a second description in terms of interacting particles on a sphere. Physicists call this model \(\mathcal N=4\) super Yang–Mills theory. The label specifies the symmetries of the model. The calculation takes the number of possible internal labels of the particles to infinity.</p>
+<p>When the interactions are strong, gravity gives a good description. When they are very weak, the particle calculation works better. In that description, the jump concerns how freely the particles can behave as separate objects. The question was whether a single jump survives at weak interaction or gives way to two continuous changes.</p>
+<p>As in the example, the formula includes a fourth power. The sign of the number multiplying that power decides between the two possibilities. Write \(\lambda\), the Greek letter lambda, for the interaction strength. <a href="https://hexagonmath.org/2611.00175v1">Claude reports a leading term of about \(-0.00148\lambda^2\)</a> for that number. For example, at \(\lambda=0.1\) the term is about \(-0.0000148\).</p>
+<p>The negative sign gives a single abrupt change for sufficiently weak positive interactions. <a href="https://www.anthropic.com/research/claude-black-hole-physics">Anthropic describes the calculation</a> and its checks. The two extremes now give the same kind of transition. The calculation leaves open what happens at intermediate strengths.</p>

@@ -1,0 +1,25 @@
+<p>Two cubes can add up to a fifth power. Take \(3^3 + 6^3 = 3^5\). The first cube is \(27\) and the second is \(216\). Together they give \(243\), exactly what you get when you multiply five copies of \(3\).</p>
+<p>Look at the three numbers that you raised to powers. They are \(3\), \(6\) and \(3\). You can divide all three by \(3\) without a remainder. Beal’s conjecture says that every sum of this kind has a prime that divides all three numbers.</p>
+<p>A <dfn>prime</dfn> is a whole number above 1 that only 1 and itself divide. A prime that divides a whole number exactly is a <dfn>prime factor</dfn> of that number. For example, \(6\) has two prime factors, \(2\) and \(3\). Only \(3\) also divides the other two numbers in our sum.</p>
+<p>In a power such as \(6^3\), the \(6\) is the <dfn>base</dfn> and the \(3\) is the <dfn>exponent</dfn>. The exponent tells you how many copies of the base to multiply. Write the three bases as \(x\), \(y\) and \(z\), and the exponents as \(i\), \(j\) and \(k\).</p>
+\[ x^i + y^j = z^k \]
+<p>All six numbers must be positive whole numbers. Each exponent must be at least three. The exponents can differ, and two or more bases can be the same.</p>
+<figure class="ai-math-side">
+<div class="table-scroll" data-scroll-region aria-label="Powers that add up and the primes shared by their bases">
+<table class="ui-table">
+<thead><tr><th scope="col">Equation</th><th scope="col">Shared prime</th></tr></thead>
+<tbody>
+<tr><td>\(2^3+2^3=2^4\)</td><td>\(2\)</td></tr>
+<tr><td>\(3^3+6^3=3^5\)</td><td>\(3\)</td></tr>
+<tr><td>\(3^2+4^2=5^2\)</td><td>None</td></tr>
+<tr><td>\(1^3+2^3=3^2\)</td><td>None</td></tr>
+</tbody>
+</table>
+</div>
+<figcaption>The last two sums each use an exponent below three.</figcaption>
+</figure>
+<p>One smaller exponent can change the answer. In \(1^3 + 2^3 = 3^2\), the two cubes add up to \(9\). The answer is a square, and no prime divides all three bases. In fact, no prime divides \(1\). So the conjecture rules out a base of \(1\) when all the exponents are at least three.</p>
+<p>You might try to make a new sum by dividing out the prime that the bases share. Start with the example that gives \(243\). Divide each base by \(3\) and keep its exponent. On the left you get \(1^3 + 2^3\), which gives \(9\). On the right you get \(1^5\), which gives \(1\).</p>
+<p>The original equation no longer holds. Dividing a base by \(3\) divides its cube by \(27\), but it divides its fifth power by \(243\). The two sides changed by different amounts.</p>
+<p>OpenAI <a href="https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf">reports a proof of Beal’s conjecture</a>. For any sum that meets the exponent rule, some prime divides all three bases. Which prime works can change from one sum to the next.</p>
+<p>OpenAI also gives a <a href="https://github.com/openai/math/blob/main/lean/docs/385.md">different proof</a> in Lean, a computer program that checks each step of a proof. Andrew Sutherland <a href="https://math.mit.edu/~drew/beal/#Beal">reports that the checks passed</a> for that statement.</p>

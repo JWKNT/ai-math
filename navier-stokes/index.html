@@ -21,7 +21,7 @@
     <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
     <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261009-reading-folio">
     <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261105-math3">
-    <link rel="stylesheet" href="../assets/styles.css?v=20261225-neighbours">
+    <link rel="stylesheet" href="../assets/styles.css?v=20261225-research">
     <script src="https://jehlp.net/site-theme/v2/components.js?v=20261105-math3" defer></script>
   </head>
   <body data-site-tone="blue">
@@ -43,9 +43,9 @@
 </figure>
 <nav class="ai-math-more" data-pagefind-ignore aria-label="More in analysis">
     <strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 15C5 15 6 4 9 4s3 16 6 16 4-10 7-10M2 12h20"/></svg>More in analysis</strong>
-    <a href="../quasi-riemann-hypothesis/"><span>Quasi-Riemann Hypothesis</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
-<a href="../sendov-conjecture/"><span>Sendov's Conjecture</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
-<a href="../connes-rigidity/"><span>Connes Rigidity Conjecture</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+    <a href="../odd-zeta-values/"><span>Odd Zeta Values</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../elliptic-curve-zeros/"><span>Riemann Hypothesis for Elliptic Curves</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../schanuels-conjecture/"><span>Schanuel’s Conjecture</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
   </nav></div>
 <p>Blow-up can happen even when nothing in an equation is infinite. Take a number <math><mi>y</mi></math> that starts at 1 and grows at a rate equal to <span class="ai-math-nobreak"><math><msup><mi>y</mi><mn class="tml-sml-pad">2</mn></msup></math>.</span> When <math><mi>y</mi></math> is 10, its rate is 100. The bigger it gets, the faster it grows. Its formula is <span class="ai-math-nobreak"><math><mrow><mi>y</mi><mo>=</mo><mn>1</mn><mi>/</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>:</span></p>
 <div class="table-scroll" data-scroll-region aria-label="Values of y at several times">
@@ -65,7 +65,9 @@
 <p>The fluid equations have a similar term, <span class="ai-math-nobreak"><math><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mo>⋅</mo><mo form="prefix" stretchy="false">∇</mo><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>u</mi></mrow></math>,</span> which contains the velocity twice. Viscosity acts against it. The question is which one is stronger.</p>
 <p>The Clay Mathematics Institute offers one million dollars for <a href="https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf">this problem</a>. It accepts a proof of either outcome. Either every smooth start stays smooth when no force acts, or some smooth start breaks down under a smooth force.</p>
 <p><a href="https://openai.com/index/navier-stokes-solution/">OpenAI reports</a> a proof of the second outcome. The fluid starts at rest, and a smooth force drives it. A vortex, a spinning swirl like water that drains from a sink, spirals inward and stretches. Its center shrinks and speeds up, and its speed has no limit at a finite time. The force stays smooth, so the infinity comes from the motion of the fluid.</p>
-<p>A fluid with no force remains open, and many mathematicians regard that as the main question. The result concerns the equations and not real water. Real fluids are made of molecules, so the equations stop applying at very small sizes. Aircraft and weather models do not change.</p>
+<p><a href="https://arxiv.org/abs/2612.23519">Zhen Lei and Xiao Ren report a stronger result</a> with a more restricted force. The force acts only in a bounded region and for a finite time. At the place and time of blow-up, the force is zero. So are all its rates of change in space and time, however many times we take them.</p>
+<p>In another version, the fluid starts in motion. Choose any positive limit on the strength of the force, however small. The authors give an example that stays below that limit everywhere and still develops unlimited speed. The starting motion can change with the chosen limit.</p>
+<p>Setting the force to zero for the entire motion remains a separate open question. These statements concern solutions of the equations. At very small scales, a model of real water must account for individual molecules.</p>
       </article>
     </main>
   </body>

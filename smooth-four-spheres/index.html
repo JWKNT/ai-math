@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="How two four-dimensional spaces can match continuously even when no smooth match works.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Smooth 4D Poincaré Conjecture">
+    <meta property="og:description" content="How two four-dimensional spaces can match continuously even when no smooth match works.">
+    <meta property="og:url" content="https://jehlp.net/ai-math/smooth-four-spheres/">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/ai-math.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The AI Math Results symbol">
+    <meta name="twitter:card" content="summary">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/ai-math/smooth-four-spheres/">
+    <title>Smooth 4D Poincaré Conjecture · AI Math Results · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/ai-math.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261009-reading-folio">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261105-math3">
+    <link rel="stylesheet" href="../assets/styles.css?v=20261225-research">
+    <script src="https://jehlp.net/site-theme/v2/components.js?v=20261105-math3" defer></script>
+  </head>
+  <body data-site-tone="blue">
+    <a class="skip-link" href="#explainer">Skip to the explanation</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/ai-math.png" width="32" height="32" alt=""><span class="site-title">AI Math Results</span></div>
+      <nav aria-label="Site links"><a href="../">All results</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="explainer" class="ai-math-shell" tabindex="-1">
+      <article class="prose ai-math-article">
+        <h1>Smooth 4D Poincaré Conjecture</h1>
+<p>Cut the surface of a globe along the equator. Each half has a circular rim. Put those rims back together, point by point, and the two halves form a sphere again. The result includes the entire surface and none of the solid ball inside.</p>
+<p>Two numbers fix a location on most of the globe. One gives the latitude, the other the longitude. Near either pole we can use a different map, with the pole at its center. A sphere like this has two dimensions because each small patch needs two numbers.</p>
+<p>There is another way to specify the same location. In three dimensions, a point is a list of three numbers. Put the center at zero and give the globe radius 1. Its surface consists of the points for which the squares of the three numbers add to 1. The point <math><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mi>/</mi><mn>5,4</mn><mi>/</mi><mn>5,0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></math> qualifies because <span class="ai-math-nobreak"><math><mrow><mn>9</mn><mi>/</mi><mn>25</mn><mo>+</mo><mn>16</mn><mi>/</mi><mn>25</mn><mo>=</mo><mn>1</mn></mrow></math>.</span></p>
+<p>Use five numbers instead, with the same rule about their squares. The result is the standard <dfn>four-sphere</dfn>. Near the point <span class="ai-math-nobreak"><math><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0,0,0,0,1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></math>,</span> we can choose the first four numbers freely, provided they stay close to zero. The last number must be the positive square root of what remains of 1. So each small patch needs just four numbers.</p>
+<p>Now consider two ways to match points between spaces. In both, every point has exactly one partner in the other space. For a <dfn>continuous</dfn> match, pick any point and its partner. By staying sufficiently close to the point, we can stay as close as we want to its partner. We require this in both directions.</p>
+<p>A <dfn>smooth</dfn> match asks more. In local maps, we can measure how fast the partner moves as we change each number. We can measure how fast those rates change, and repeat this as often as we like. All these rates must vary continuously. The same rule applies on the way back. A space is smooth when its local maps fit together smoothly wherever they overlap.</p>
+<div class="ai-math-margin"><figure class="ai-math-side">
+<div class="table-scroll" data-scroll-region aria-label="Distances from zero before and after cubing">
+<table class="ui-table">
+<thead><tr><th scope="col">Start</th><th scope="col">Cube</th><th scope="col">Stretch on return</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>1/2</td><td>1/8</td><td>4</td></tr>
+<tr><td>1/4</td><td>1/64</td><td>16</td></tr>
+<tr><td>1/8</td><td>1/512</td><td>64</td></tr>
+</tbody>
+</table>
+</div>
+<figcaption>Divide the starting distance by its cube to get the stretch on the way back.</figcaption>
+</figure>
+<nav class="ai-math-more" data-pagefind-ignore aria-label="More in geometry">
+    <strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20 13 3l8 17ZM8 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0"/></svg>More in geometry</strong>
+    <a href="../knotted-two-spheres/"><span>Knotted Two-Spheres</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../strong-bombieri-lang/"><span>Strong Bombieri–Lang Conjecture</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../strongly-polynomial-linear-programming/"><span>Strongly Polynomial Linear Programming</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+  </nav></div>
+<p>Even on a line, the return trip matters. Match each number <math><mi>x</mi></math> with its cube <span class="ai-math-nobreak"><math><msup><mi>x</mi><mn class="tml-sml-pad">3</mn></msup></math>.</span> On the way back, the interval from 0 to <math><mrow><mn>1</mn><mi>/</mi><mn>8</mn></mrow></math> stretches to the interval from 0 to <span class="ai-math-nobreak"><math><mrow><mn>1</mn><mi>/</mi><mn>2</mn></mrow></math>.</span> That is a factor of 4. Each time we halve the starting distance, the stretch grows fourfold. The return trip has no finite rate at zero.</p>
+<p>That particular match fails, but the line still has a smooth match with itself. Just pair every number with the same number. To rule out a smooth match between two spaces, we must rule out every possible pairing.</p>
+<p>The <dfn>smooth four-dimensional Poincaré conjecture</dfn> says that a smooth space matching the standard four-sphere continuously in both directions also admits a smooth match. <a href="https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf">OpenAI reports a counterexample</a>. Such a space is called an <dfn>exotic four-sphere</dfn>.</p>
+<p><a href="https://github.com/openai/math/blob/main/lean/docs/381.md">OpenAI</a> and <a href="https://github.com/manolesc/ExoticFourSphere">Levent Alpöge at Anthropic</a> gave separate arguments in Lean, a computer program that checks each step of a proof. <a href="https://math.mit.edu/~drew/exotic4sphere/">Andrew Sutherland reports that both passed his checks</a>. Those checks cover the existence of an exotic four-sphere.</p>
+<p>A <a href="https://github.com/openai/math/blob/main/preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/paper.pdf">second OpenAI paper reports infinitely many examples</a>. Even though all match the standard four-sphere continuously, no two of them match each other smoothly.</p>
+      </article>
+    </main>
+  </body>
+</html>

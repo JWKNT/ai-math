@@ -1,0 +1,28 @@
+<p>Take two numbers, \(1\) and \(\sqrt{2}\). You cannot get the second by multiplying the first by a fraction. Yet a simple equation connects them. The square of the second number equals twice the first. Schanuel’s conjecture uses the difference between these two kinds of connection.</p>
+<p>For the first kind, multiply each number on a list by a fraction and add the results. Negative fractions and zero are allowed. Try to make the sum zero, with at least one multiplier different from zero. For \(2\) and \(3\), you can do this because \(3 \times 2 + (-2) \times 3 = 0\).</p>
+<p>If you cannot do it, call the numbers <dfn>linearly independent</dfn> over the fractions. The pair \(1\) and \(\sqrt{2}\) passes this test. The pair \(2\) and \(3\) fails it.</p>
+<p>The second test allows many more equations. A <dfn>polynomial</dfn> is a formula that only adds and multiplies numbers and variables. Use one variable per number on the list. All fixed numbers in the formula must be fractions.</p>
+<p>Try to make the polynomial zero when you put in the numbers from your list. Leave out formulas that always give zero, such as \(x - x\). For \(x = 1\) and \(y = \sqrt{2}\), the polynomial \(y^2 - 2x\) gives zero. So this pair fails the second test.</p>
+<p>If no such polynomial works, the numbers are <dfn>algebraically independent</dfn> over the fractions. A polynomial can use just one of the variables, so even one number that satisfies an equation can make the list fail.</p>
+<p>To apply the conjecture, make a second list. For each number \(z\) on the first list, calculate its <dfn>exponential</dfn>, written \(\exp(z)\). Start with \(1\). At each step, multiply the previous term by \(z\) and divide by the step number. Count the steps from \(1\).</p>
+\[ \exp(z) = 1 + z + \frac{z^2}{2} + \frac{z^3}{2 \times 3} + \cdots \]
+<p>The dots mean to continue forever. The exponential is the number the running sum approaches. The special name for \(\exp(1)\) is \(e\).</p>
+<figure class="ai-math-side">
+<div class="table-scroll" data-scroll-region aria-label="First five steps in the sum for e">
+<table class="ui-table">
+<thead><tr><th scope="col">Term</th><th scope="col">Running sum</th></tr></thead>
+<tbody>
+<tr><td>\(1\)</td><td>\(1\)</td></tr>
+<tr><td>\(1\)</td><td>\(2\)</td></tr>
+<tr><td>\(1/2\)</td><td>\(5/2\)</td></tr>
+<tr><td>\(1/6\)</td><td>\(8/3\)</td></tr>
+<tr><td>\(1/24\)</td><td>\(65/24\)</td></tr>
+</tbody>
+</table>
+</div>
+<figcaption>For \(e\), each step divides the previous term by the next counting number.</figcaption>
+</figure>
+<p>The starting list can even contain complex numbers. A <dfn>complex number</dfn> has the form \(a + bi\), where \(i^2 = -1\). It is a point on a flat map, with \(a\) across and \(b\) up. The same sum gives its exponential.</p>
+<p>OpenAI <a href="https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf">reports a proof of Schanuel’s conjecture</a>. Start with any finite list of linearly independent numbers. From the two lists together you can choose as many algebraically independent numbers as you started with.</p>
+<p>Start again with \(1\) and \(\sqrt{2}\). The new list contains \(e\) and \(\exp(\sqrt{2})\). You need two numbers that pass the second test together. Neither original number can qualify, since \(1\) solves \(x - 1 = 0\) and \(\sqrt{2}\) solves \(x^2 - 2 = 0\). The conjecture says the two new numbers pass together.</p>
+<p>The paper also reports that \(e\) and \(\pi\) pass the second test together. The Greek letter \(\pi\), or pi, stands for the distance around a circle divided by its diameter. Andrew Sutherland <a href="https://math.mit.edu/~drew/schanuel/#AlgebraicIndependenceEPi">reports successful checks of their algebraic independence</a> in Lean, a computer program that checks each step of a proof.</p>

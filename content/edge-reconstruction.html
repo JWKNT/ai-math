@@ -1,0 +1,15 @@
+<p>Draw four dots. Join the first dot to each of the other three. Make three copies of the drawing on separate cards. On each card erase a different line, keeping every dot.</p>
+<p>All three cards look alike once you move the dots around. Two lines meet at one dot, and a fourth dot stands alone. Someone who sees only the cards might reasonably guess that the original drawing had three lines meeting at one dot.</p>
+<figure class="ai-math-side">
+{{fig:geom-deck}}
+<figcaption>Erase a dashed line from either drawing. On the card below, two lines meet and one dot stands alone.</figcaption>
+</figure>
+<p>There is another possibility. Draw a triangle and put an extra dot beside it. Make three cards by erasing a different side of the triangle each time. Again each card shows two lines meeting at a dot, with one dot left over.</p>
+<p>A <dfn>graph</dfn> is a set of dots, called vertices, joined by lines, called edges. Here each edge joins two different vertices and has no arrow. Each pair can have at most one edge. Two drawings represent the same graph if we can match their dots so that exactly the same pairs are joined.</p>
+<p>Our two originals are different graphs. The triangle drawing has a dot with no neighbors. In the first drawing every dot has at least one neighbor. Moving the dots cannot change this difference.</p>
+<p>The full collection of cards is called the <dfn>edge deck</dfn>. Every card shows the original graph with one edge missing. The dots have no names, so we cannot track a particular dot from card to card. We do know how many copies of each card occur.</p>
+<p>The <dfn>edge reconstruction conjecture</dfn> says that every graph with at least four edges has only one possible original for its deck. Our two examples have three edges each. So the conjecture would fail if we lowered four to three.</p>
+<p><a href="https://github.com/google-research/google-research/blob/master/cogentic_research_papers/edge_reconstruction/paper.pdf">Google reports a proof</a> for graphs with at least four vertices and at least 1,000 times as many edges as vertices. The team used <a href="https://research.google/blog/mathematical-proof-discovery-with-gemini/">Cogentic with Gemini</a> to study the problem.</p>
+<p>For a graph with 3,000 vertices, the guarantee starts at 3,000,000 edges. To see how much room that leaves, join every pair. Each dot has 2,999 neighbors. Multiplying by 3,000 counts each edge twice, once from each end. Dividing by two gives 4,498,500 edges.</p>
+<p>So even if we remove 1,498,500 edges of our choice before making the cards, the reported result still gives a unique original. We can remove all the edges at some dots and leave them standing alone.</p>
+<p>On the other hand, a ring of 3,000 dots has just 3,000 edges. That ring meets the four-edge requirement in the conjecture. The new guarantee by itself tells us nothing about that deck.</p>

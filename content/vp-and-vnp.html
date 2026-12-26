@@ -1,0 +1,26 @@
+<p>A café offers a sandwich and a drink. It has 2 kinds of roll and 3 kinds of wrap. The drinks are 3 kinds of juice and 4 kinds of tea. A customer can choose any sandwich with any drink.</p>
+<p>One way to count the possible orders separates them into four groups. The 2 rolls and 3 juices give 6 orders. The rolls and teas give 8 more. The two groups with wraps give 9 and 12. Adding the four counts gives 35.</p>
+<figure class="ai-math-side">
+<div class="table-scroll" data-scroll-region aria-label="Lunch orders by type of sandwich and drink">
+<table class="ui-table">
+<thead><tr><th scope="col">Choice</th><th scope="col">Order</th><th scope="col">Count</th></tr></thead>
+<tbody>
+<tr><td>00</td><td>Roll and juice</td><td>6</td></tr>
+<tr><td>01</td><td>Roll and tea</td><td>8</td></tr>
+<tr><td>10</td><td>Wrap and juice</td><td>9</td></tr>
+<tr><td>11</td><td>Wrap and tea</td><td>12</td></tr>
+</tbody>
+</table>
+</div>
+<figcaption>The first digit selects a type of sandwich. The second selects a type of drink.</figcaption>
+</figure>
+<p>A shorter count adds the kinds of sandwich and the kinds of drink separately. That gives \(2 + 3 = 5\) sandwiches and \(3 + 4 = 7\) drinks. There are \(5 \times 7 = 35\) orders.</p>
+<p>Let \(a,b,c,d\) stand for the four counts on the menu, in order. The two calculations agree for every menu because</p>
+\[ ac + ad + bc + bd = (a+b)(c+d). \]
+<p>A <dfn>polynomial</dfn> is a formula that only adds and multiplies numbers and variables. Both sides give the same polynomial. Subtraction fits the definition because multiplying by \(-1\) changes a sign. Its <dfn>degree</dfn> is the largest number of variable factors in a term after expansion. Here the degree is 2. A repeated factor counts each time, so \(a^3\) has degree 3.</p>
+<p>Now let a meal have \(n\) courses, with two groups of options for each course. This gives a family of polynomials, one for each \(n\). Each polynomial has \(2n\) variables and degree \(n\). Each choice of groups needs \(n\) digits, each 0 or 1. Such a digit is a <dfn>bit</dfn>. Ten courses give \(2^{10} = 1{,}024\) choices of groups.</p>
+<p>An <dfn>arithmetic circuit</dfn> is a list of steps that add, subtract or multiply two quantities. A step can use variables, fixed numbers and previous results. The list must give the required polynomial exactly. The short count for \(n\) courses uses \(n\) additions and \(n-1\) multiplications. Ten courses take just 19 steps.</p>
+<p>The classes <dfn>VP</dfn> and <dfn>VNP</dfn> contain families of polynomials. In both classes, a fixed polynomial in \(n\) limits the degree and the number of variables. For VP, a polynomial in \(n\) must also limit the number of circuit steps. The circuit can change with \(n\). The menu family belongs to VP.</p>
+<p>VNP allows one more operation. A circuit of the kind allowed in VP also takes a list of extra bits. A polynomial in \(n\) limits the length of that list. The new polynomial is the sum of the circuit’s outputs over all settings of the bits. The menu table gives a small example of such a sum. With no extra bits there is just one output, so VNP includes VP.</p>
+<p><a href="https://github.com/openai/math/blob/main/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf">OpenAI</a> and <a href="https://github.com/anthropics/formal-math/tree/main/vp-vnp">Anthropic</a> each report that some families in VNP lie outside VP. For those families, no short arithmetic circuit can replace the whole sum as it did for lunch. The claim concerns exact formulas, even if circuits can use any fixed numbers on the number line. The separate question called P versus NP concerns problems with yes or no answers.</p>
+<p><a href="https://github.com/openai/math/blob/main/lean/docs/379.md">OpenAI describes the result in Lean</a>, a computer program that checks each step of a proof. Anthropic credits its model Claude with a separate argument. It reports that no human mathematician has checked that argument.</p>

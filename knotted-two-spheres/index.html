@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="How a surface in four dimensions can pass a test for an ordinary sphere and still be smoothly knotted.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Knotted Two-Spheres">
+    <meta property="og:description" content="How a surface in four dimensions can pass a test for an ordinary sphere and still be smoothly knotted.">
+    <meta property="og:url" content="https://jehlp.net/ai-math/knotted-two-spheres/">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/ai-math.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The AI Math Results symbol">
+    <meta name="twitter:card" content="summary">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/ai-math/knotted-two-spheres/">
+    <title>Knotted Two-Spheres · AI Math Results · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/ai-math.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261009-reading-folio">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261105-math3">
+    <link rel="stylesheet" href="../assets/styles.css?v=20261225-research">
+    <script src="https://jehlp.net/site-theme/v2/components.js?v=20261105-math3" defer></script>
+  </head>
+  <body data-site-tone="blue">
+    <a class="skip-link" href="#explainer">Skip to the explanation</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/ai-math.png" width="32" height="32" alt=""><span class="site-title">AI Math Results</span></div>
+      <nav aria-label="Site links"><a href="../">All results</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="explainer" class="ai-math-shell" tabindex="-1">
+      <article class="prose ai-math-article">
+        <h1>Knotted Two-Spheres</h1>
+<p>Imagine a closed loop of string with a knot in it. A small piece of the string looks much like a piece of an ordinary circular loop. The knot depends on how the whole string sits in the space around it.</p>
+<p>One test for a knot uses a second loop. Hold the string still and draw a closed route through the space around it. Keep one point of the route fixed as a starting point. You can move the rest of the route across itself, but it must never touch the string.</p>
+<p>For an ordinary circular loop of string, take a route that goes through its middle and returns around the outside. Call that trip one turn. The same trip in reverse counts as minus one turn. A trip followed by its reverse can shrink back to the starting point.</p>
+<div class="ai-math-margin"><figure class="ai-math-side">
+<svg viewBox="0 0 340 172" role="img" aria-label="A clockwise route and its reverse, both starting on the right of a point." preserveAspectRatio="xMinYMin meet"><circle class="fig-accent" cx="86" cy="78" r="57"/><circle class="fig-dot" cx="86" cy="78" r="4"/><circle class="fig-open" cx="143" cy="78" r="4"/><polyline class="fig-accent" points="81,15 91,21 81,27"/><text x="86" y="161" class="fig-label" text-anchor="middle">One turn</text><circle class="fig-accent" cx="254" cy="78" r="57"/><circle class="fig-dot" cx="254" cy="78" r="4"/><circle class="fig-open" cx="311" cy="78" r="4"/><polyline class="fig-accent" points="259,15 249,21 259,27"/><text x="254" y="161" class="fig-label" text-anchor="middle">One reverse turn</text></svg>
+<figcaption>Each route starts on the right. The two routes make opposite turns around the same point in a slice through the string.</figcaption>
+</figure>
+<nav class="ai-math-more" data-pagefind-ignore aria-label="More in geometry">
+    <strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20 13 3l8 17ZM8 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0"/></svg>More in geometry</strong>
+    <a href="../smooth-four-spheres/"><span>Smooth 4D Poincaré Conjecture</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../polytope-diameter/"><span>Polynomial Hirsch Conjecture</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../strong-bombieri-lang/"><span>Strong Bombieri–Lang Conjecture</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+  </nav></div>
+<p>Start with three turns in one direction. Follow them with two turns in the other direction. The total is <span class="ai-math-nobreak"><math><mrow><mn>3</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>1</mn></mrow></math>.</span> You can move that route into the shape of a single turn. Two forward turns followed by two reverse turns give zero, just like staying still.</p>
+<p>The remarkable fact for the ordinary circle is that this count gives a complete test. Routes with the same count can move into one another. Routes with different counts cannot. The collection of route types, with the rule for joining trips, is the <dfn>knot group</dfn>.</p>
+<p>Now add one dimension to the string and one to its surroundings. The string becomes a <dfn>two-sphere</dfn>, a surface like the skin of a ball. In four dimensions, a point is a list of four numbers. We can use these as local directions in the space around that surface.</p>
+<p>The paper uses the standard <dfn>four-sphere</dfn> as the surrounding space. To describe the whole space at once, take five numbers whose squares add to 1. Setting the last two numbers to zero leaves the ordinary two-sphere. This placement is the unknotted example.</p>
+<p>A small patch of the surface extends in two directions. A flat slice across the patch in the two remaining directions meets it at one point. A small circle around that point gives one turn. We can again ask whether joining trips works exactly like adding signed whole numbers.</p>
+<p>There are two different rules for moving the surface itself. A <dfn>continuous</dfn> motion moves the surrounding space without jumps, tears or two points merging. We must be able to reverse it continuously. A <dfn>smooth</dfn> motion also has continuous rates of change in both directions, including rates of change of every higher order.</p>
+<p><a href="https://github.com/openai/math/blob/main/preprints/A-smoothly-knotted-two-sphere-with-infinite-cyclic-knot-group-December-4-2026/paper.pdf">OpenAI reports a smooth two-sphere</a> whose routes obey exactly the counting rule of the unknotted example. The paper says a continuous motion can take it to that example, but no smooth motion can. This time the surrounding four-sphere stays standard. The difficulty lies in the placement of the surface inside it.</p>
+      </article>
+    </main>
+  </body>
+</html>

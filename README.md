@@ -4,10 +4,12 @@ What each AI mathematics result means, in plain language and without the proof, 
 [jehlp.net/ai-math](https://jehlp.net/ai-math/). It uses the shared
 [site theme](https://jehlp.net/site-theme/) and its `ai-math` mark.
 
+The [December 2026 reading guide](REVIEW-2026-12.md) lists 25 new articles, the changes to earlier results and links to independent proof checks.
+
 ## Add a result
 
 Append an entry to `data/results.json` and add its subjects to `lib/subjects.mjs` and write its body in `content/<slug>.html`.
-The build sorts the index alphabetically by title. Follow the `jehlp-math-explainer` skill in site-theme.
+The build sorts the index alphabetically by title. For closely related articles, use `readingGroups` in `lib/subjects.mjs` to suggest companions in the margin. Follow the `jehlp-math-explainer` skill in site-theme.
 
 A body is plain paragraphs and one `ai-math-side` figure or table for the margin, in 400 to 800 words.
 It uses the baseline in the skill and defines every other term at first use, in the standard words

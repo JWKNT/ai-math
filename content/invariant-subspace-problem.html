@@ -1,0 +1,16 @@
+<p>Take a point \((x,y)\) on a grid. Swap its two coordinates and double both. The point \((1,0)\) goes to \((0,2)\), and \((0,2)\) goes to \((4,0)\). A point on the horizontal axis can leave that axis in one step.</p>
+<p>The diagonal line \(y=x\) behaves differently. Every point on it stays on it. For instance, \((1,1)\) goes to \((2,2)\), then to \((4,4)\). The line is <dfn>invariant</dfn> under the rule. This means that the rule sends every point of the line to a point of the same line.</p>
+<figure class="ai-math-side">
+{{fig:comp-line}}
+<figcaption>The blue points stay on the diagonal. The other points alternate between the two axes.</figcaption>
+</figure>
+<p>A rule that sends points of a space to points of that space is an <dfn>operator</dfn>. To add two points, add their matching coordinates. To multiply a point by a number, multiply each coordinate by that number.</p>
+<p>An operator is <dfn>linear</dfn> if it respects both operations. For example, applying the rule to a sum gives the same answer as applying it to each point and adding the results. Applying it to a multiple of a point gives that multiple of the answer. The rule that swaps and doubles has both properties.</p>
+<p>A <dfn>subspace</dfn> contains the zero point and includes all sums and multiples of its points. The diagonal line is a subspace. A subspace is <dfn>closed</dfn> if it contains every point that its points can approach as closely as desired. The diagonal also passes this test.</p>
+<p>The invariant subspace problem concerns a space where each point is an endless list of numbers. A <dfn>complex number</dfn> has the form \(a + bi\), where \(i^2 = -1\). It is a point on a flat map, with \(a\) across and \(b\) up. Its length is \(\sqrt{a^2+b^2}\). Each entry in the list can be a complex number.</p>
+<p>Square the lengths of the entries and add them. The list belongs to the space if this sum stays finite. Here a multiple can use any complex number. The square root of the sum gives the length of the whole list. The distance between two lists is the length of their difference.</p>
+<p>Mathematicians call this space \(\ell^2\), pronounced “ell squared”. It is an example of a Hilbert space.</p>
+<p>The list \(3,4,0,0,\ldots\) has length \(\sqrt{9+16}=5\). A list of all ones has no finite length.</p>
+<p>An operator is <dfn>bounded</dfn> if one fixed multiple of the input length always limits the output length. For example, putting a zero at the front shifts every entry one place and preserves the length.</p>
+<p>For that shift, the lists that start with zero form a closed invariant subspace. It contains more than the zero list and less than the entire space. The problem asks whether every bounded linear operator on this space has such a subspace.</p>
+<p><a href="https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf">A paper by Claude, an AI model at Anthropic, gives a counterexample</a>. For this operator the only closed invariant subspaces are the zero list alone and the entire space. <a href="https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces">Anthropic researchers</a> report that they checked the argument. <a href="https://arxiv.org/abs/2612.21477">Terence Tao gives a separate explanation</a> of the construction.</p>

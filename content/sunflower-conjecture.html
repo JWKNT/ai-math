@@ -1,0 +1,15 @@
+<p>Three cards each have four numbers on them. The first has 1, 2, 3 and 4. The second has 1, 2, 5 and 6. The third has 1, 2, 7 and 8.</p>
+<p>Choose any two cards and read off the numbers they share. The answer is always 1 and 2. If you cover those numbers on all three cards, none of the numbers you can still see occurs twice.</p>
+<p>A <dfn>set</dfn> is a collection in which order does not matter and each item counts only once. Think of each card as a set. A <dfn>sunflower</dfn> is a collection of different sets in which every pair shares exactly the same items. Those shared items form the <dfn>core</dfn>. The items left in each set form one <dfn>petal</dfn>.</p>
+<figure class="ai-math-side">
+{{fig:geom-sunflower}}
+<figcaption>Each card takes the two numbers in the center and the two numbers in one petal.</figcaption>
+</figure>
+<p>Change just one number on the third card. Replace 7 with 3. The numbers 1 and 2 still occur on every card, but the first and third cards now also share 3. The three cards no longer form a sunflower.</p>
+<p>At the other extreme, three cards with no numbers in common between any pair do form a sunflower. The core is empty. For example, the three pairs \(\{1,2\}\), \(\{3,4\}\) and \(\{5,6\}\) work.</p>
+<p>Suppose you want to collect many different cards while avoiding every possible three-petal sunflower. You can use as many different numbers as you like. The only restriction on each card is its size.</p>
+<p>Try cards with three numbers each. Give yourself a choice between 1 and 2, then between 3 and 4, then between 5 and 6. Take one number from each pair. These choices give \(2\times2\times2=8\) different cards.</p>
+<p>Pick three of the eight cards. Somewhere the three choices must differ. At that pair of numbers, two cards agree and the other card takes the only other choice. So two cards share a number that the third lacks. The collection avoids three-petal sunflowers.</p>
+<p>A fourth pair of choices doubles the collection to 16 cards. With \(k\) pairs we get \(2^k\) cards. The <dfn>sunflower conjecture</dfn> of Paul Erdős and Richard Rado asks whether some fixed base in place of 2 always sets a limit.</p>
+<p><a href="https://github.com/openai/math/blob/main/preprints/An-exponential-bound-for-sunflowers-November-24-2026/paper.pdf">OpenAI reports that such a base exists</a> for each chosen number of petals from 3 upward. Call the base \(B\). For every positive whole number \(k\), more than \(B^k\) different cards with at most \(k\) items each must contain the requested sunflower.</p>
+<p>You choose the number of petals first. The same \(B\) must then work for every card size and every supply of items. OpenAI also gives the <a href="https://github.com/openai/math/blob/main/lean/docs/379.md">equal-size version</a> in Lean, a computer program that checks each step of a proof. That version says a base exists without specifying how small it can be.</p>

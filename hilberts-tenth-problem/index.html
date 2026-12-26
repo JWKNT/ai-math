@@ -21,7 +21,7 @@
     <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
     <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261009-reading-folio">
     <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261105-math3">
-    <link rel="stylesheet" href="../assets/styles.css?v=20261225-neighbours">
+    <link rel="stylesheet" href="../assets/styles.css?v=20261225-research">
     <script src="https://jehlp.net/site-theme/v2/components.js?v=20261105-math3" defer></script>
   </head>
   <body data-site-tone="blue">
@@ -53,14 +53,15 @@
 </figure>
 <nav class="ai-math-more" data-pagefind-ignore aria-label="More in number theory">
     <strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4 4 20M15 4l-3 16M2 10l18-2M1 16l18-2"/></svg>More in number theory</strong>
-    <a href="../quasi-riemann-hypothesis/"><span>Quasi-Riemann Hypothesis</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
-<a href="../z-diophantine-in-q/"><span><span class="ui-math-char">ℤ</span> is Diophantine in <span class="ui-math-char">ℚ</span></span><span class="ui-link-arrow" aria-hidden="true"></span></a>
-<a href="../ehrhart-volume/"><span>Ehrhart Volume Conjecture</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+    <a href="../z-diophantine-in-q/"><span><span class="ui-math-char">ℤ</span> is Diophantine in <span class="ui-math-char">ℚ</span></span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../nagell-ljunggren-equation/"><span>Nagell–Ljunggren Equation</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../odd-zeta-values/"><span>Odd Zeta Values</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
   </nav></div>
 <p>The new result asks the same question for fractions. Fractions change the answers, as the table shows. The equation <math><mrow><mn>2</mn><mi>x</mi><mo>=</mo><mn>1</mn></mrow></math> has no whole-number solution, but it has the fraction <span class="ai-math-nobreak"><math><mrow><mi>x</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>2</mn></mrow></math>.</span></p>
-<p>Fraction solutions can also be enormous. For <span class="ai-math-nobreak"><math><mrow><msup><mi>y</mi><mn class="tml-sml-pad">2</mn></msup><mo>=</mo><msup><mi>x</mi><mn class="tml-sml-pad">3</mn></msup><mo>+</mo><mn>877</mn><mi>x</mi></mrow></math>,</span> take the simplest solution with <math><mi>x</mi></math> not zero. The top number of the fraction <math><mi>x</mi></math> has 42 digits. So a search can miss an answer for a very long time.</p>
+<p>Fraction solutions can also be enormous. For <span class="ai-math-nobreak"><math><mrow><msup><mi>y</mi><mn class="tml-sml-pad">2</mn></msup><mo>=</mo><msup><mi>x</mi><mn class="tml-sml-pad">3</mn></msup><mo>+</mo><mn>877</mn><mi>x</mi></mrow></math>,</span> look for a solution with <math><mi>x</mi></math> different from zero. In the <a href="https://dcain.etsin.upm.es/~jorge/kolkata2017.pdf#page=39">smallest such solution</a>, the top number of the fraction <math><mi>x</mi></math> has 42 digits. A search through small fractions would miss it.</p>
 <p>The 1970 argument does not transfer directly, because its equations need whole-number solutions. A fraction that solves the equation says nothing about the program. So the question for fractions stayed open for decades.</p>
-<p><a href="https://github.com/openai/math/blob/main/preprints/Hilberts-tenth-problem-over-the-rational-numbers-October-6-2026/main.pdf">An OpenAI paper</a> reports that the answer is still no. No method can decide, for each polynomial equation built from whole numbers, if it has a fraction solution. This holds even when the highest power in the equation is at most 4. A <a href="../z-diophantine-in-q/">later paper</a> reports a more direct route.</p>
+<p><a href="https://github.com/openai/math/blob/main/preprints/Hilberts-tenth-problem-over-the-rational-numbers-October-6-2026/main.pdf">An OpenAI paper</a> reports that the answer is still no. No method can decide, for each polynomial equation built from whole numbers, if it has a fraction solution. The paper allows any number of variables. Its result holds even if each term multiplies at most four variables together, counting repeats. For example, <math><mrow><msup><mi>x</mi><mn class="tml-sml-pad">2</mn></msup><msup><mi>y</mi><mn class="tml-sml-pad">2</mn></msup></mrow></math> uses four, because it means <math><mi>x</mi></math> times <math><mi>x</mi></math> times <math><mi>y</mi></math> times <span class="ai-math-nobreak"><math><mi>y</mi></math>.</span></p>
+<p>A separate project reports a <a href="https://github.com/elliotglazer/diophantine-z-q/blob/main/scripts/lean/results.txt">proof of the negative answer for fractions</a> in Lean, a computer program that checks each step of a proof. That proof uses <a href="../z-diophantine-in-q/">an equation that tests for whole numbers</a>. With a copy of that test for each variable, a method for fractions could also decide every case for whole numbers.</p>
       </article>
     </main>
   </body>

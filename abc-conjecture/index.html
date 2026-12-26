@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="How the different primes in a sum limit how large the answer can be.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="abc Conjecture">
+    <meta property="og:description" content="How the different primes in a sum limit how large the answer can be.">
+    <meta property="og:url" content="https://jehlp.net/ai-math/abc-conjecture/">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/ai-math.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The AI Math Results symbol">
+    <meta name="twitter:card" content="summary">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/ai-math/abc-conjecture/">
+    <title>abc Conjecture · AI Math Results · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/ai-math.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261009-reading-folio">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261105-math3">
+    <link rel="stylesheet" href="../assets/styles.css?v=20261225-research">
+    <script src="https://jehlp.net/site-theme/v2/components.js?v=20261105-math3" defer></script>
+  </head>
+  <body data-site-tone="blue">
+    <a class="skip-link" href="#explainer">Skip to the explanation</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/ai-math.png" width="32" height="32" alt=""><span class="site-title">AI Math Results</span></div>
+      <nav aria-label="Site links"><a href="../">All results</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="explainer" class="ai-math-shell" tabindex="-1">
+      <article class="prose ai-math-article">
+        <h1>abc Conjecture</h1>
+<p>The sum <math><mrow><mn>3</mn><mo>+</mo><mn>125</mn><mo>=</mo><mn>128</mn></mrow></math> uses only three primes. The number <math><mn>125</mn></math> is <span class="ai-math-nobreak"><math><mrow><mn>5</mn><mo>×</mo><mn>5</mn><mo>×</mo><mn>5</mn></mrow></math>,</span> and <math><mn>128</mn></math> is seven copies of <math><mn>2</mn></math> multiplied together. Keep just one copy of each prime in the sum. Multiply them and you get <span class="ai-math-nobreak"><math><mrow><mn>2</mn><mo>×</mo><mn>3</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>30</mn></mrow></math>,</span> much less than <span class="ai-math-nobreak"><math><mn>128</mn></math>.</span></p>
+<p>A <dfn>prime</dfn> is a whole number above 1 that only 1 and itself divide. A prime that divides a whole number exactly is a <dfn>prime factor</dfn> of that number. The prime factors of <math><mn>12</mn></math> are <math><mn>2</mn></math> and <span class="ai-math-nobreak"><math><mn>3</mn></math>,</span> because <span class="ai-math-nobreak"><math><mrow><mn>12</mn><mo>=</mo><mn>2</mn><mo>×</mo><mn>2</mn><mo>×</mo><mn>3</mn></mrow></math>.</span></p>
+<p>Write a sum of positive whole numbers as <span class="ai-math-nobreak"><math><mrow><mi>a</mi><mo>+</mo><mi>b</mi><mo>=</mo><mi>c</mi></mrow></math>.</span> Use only sums in which <math><mi>a</mi></math> and <math><mi>b</mi></math> have no prime factor in common. For example, <math><mrow><mn>6</mn><mo>+</mo><mn>10</mn><mo>=</mo><mn>16</mn></mrow></math> is out because both <math><mn>6</mn></math> and <math><mn>10</mn></math> have the factor <span class="ai-math-nobreak"><math><mn>2</mn></math>.</span></p>
+<p>List the different prime factors of <span class="ai-math-nobreak"><math><mi>a</mi></math>,</span> <math><mi>b</mi></math> and <math><mi>c</mi></math> together. Multiply each prime once, however often it occurs. Call the result the <dfn>radical</dfn>, and write it as <span class="ai-math-nobreak"><math><mi>R</mi></math>.</span> The number <math><mn>1</mn></math> contributes no primes. In <span class="ai-math-nobreak"><math><mrow><mn>1</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>9</mn></mrow></math>,</span> the only primes are <math><mn>2</mn></math> from <math><mn>8</mn></math> and <math><mn>3</mn></math> from <span class="ai-math-nobreak"><math><mn>9</mn></math>.</span> So <span class="ai-math-nobreak"><math><mrow><mi>R</mi><mo>=</mo><mn>6</mn></mrow></math>.</span></p>
+<div class="ai-math-margin"><figure class="ai-math-side">
+<div class="table-scroll" data-scroll-region aria-label="Sums and the products of their distinct prime factors">
+<table class="ui-table">
+<thead><tr><th scope="col">Sum</th><th scope="col">Primes</th><th scope="col"><math><mi>R</mi></math></th></tr></thead>
+<tbody>
+<tr><td><math><mrow><mn>1</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>3</mn></mrow></math></td><td><math><mn>2,3</mn></math></td><td><math><mn>6</mn></math></td></tr>
+<tr><td><math><mrow><mn>1</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>9</mn></mrow></math></td><td><math><mn>2,3</mn></math></td><td><math><mn>6</mn></math></td></tr>
+<tr><td><math><mrow><mn>1</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>6</mn></mrow></math></td><td><math><mn>2,3,5</mn></math></td><td><math><mn>30</mn></math></td></tr>
+<tr><td><math><mrow><mn>3</mn><mo>+</mo><mn>125</mn><mo>=</mo><mn>128</mn></mrow></math></td><td><math><mn>2,3,5</mn></math></td><td><math><mn>30</mn></math></td></tr>
+</tbody>
+</table>
+</div>
+<figcaption>Two sums can have the same radical and very different totals.</figcaption>
+</figure>
+<nav class="ai-math-more" data-pagefind-ignore aria-label="More in number theory">
+    <strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4 4 20M15 4l-3 16M2 10l18-2M1 16l18-2"/></svg>More in number theory</strong>
+    <a href="../beals-conjecture/"><span>Beal’s Conjecture</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../signed-catalan-equation/"><span>Catalan’s Equation with Fractions</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../nagell-ljunggren-equation/"><span>Nagell–Ljunggren Equation</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+  </nav></div>
+<p>Sometimes <math><mi>c</mi></math> is larger than <span class="ai-math-nobreak"><math><mi>R</mi></math>.</span> The abc conjecture limits how often it can be much larger. To make that comparison precise, choose any positive whole number <span class="ai-math-nobreak"><math><mi>n</mi></math>.</span> Raise <math><mi>c</mi></math> to the power <math><mi>n</mi></math> and give <math><mi>R</mi></math> one extra power.</p>
+<p>Call the sum an exception if <math><msup><mi>c</mi><mi class="tml-sml-pad">n</mi></msup></math> is still larger than <span class="ai-math-nobreak"><math><msup><mi>R</mi><mrow class="tml-med-pad"><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msup></math>.</span> The conjecture says that for each choice of <span class="ai-math-nobreak"><math><mi>n</mi></math>,</span> there are only finitely many exceptions. That means a complete list has an end, even if you allow sums of any size.</p>
+<p>Try <math><mrow><mi>n</mi><mo>=</mo><mn>2</mn></mrow></math> on the first example, where <math><mrow><mi>c</mi><mo>=</mo><mn>128</mn></mrow></math> and <span class="ai-math-nobreak"><math><mrow><mi>R</mi><mo>=</mo><mn>30</mn></mrow></math>.</span> The square <math><msup><mn>128</mn><mn>2</mn></msup></math> gives <span class="ai-math-nobreak"><math><mn>16,384</mn></math>.</span> The cube <math><msup><mn>30</mn><mn>3</mn></msup></math> gives <span class="ai-math-nobreak"><math><mn>27,000</mn></math>,</span> so this sum stays off the list.</p>
+<p>Now take <span class="ai-math-nobreak"><math><mrow><mi>n</mi><mo>=</mo><mn>3</mn></mrow></math>.</span> The cube <math><msup><mn>128</mn><mn>3</mn></msup></math> gives <span class="ai-math-nobreak"><math><mn>2,097,152</mn></math>,</span> while <math><msup><mn>30</mn><mn>4</mn></msup></math> gives <span class="ai-math-nobreak"><math><mn>810,000</mn></math>.</span> The same sum now counts as an exception. The list can grow when you increase <span class="ai-math-nobreak"><math><mi>n</mi></math>.</span></p>
+<p>OpenAI <a href="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf">reports a proof of the conjecture</a> and a way to find a limit for each list. Given <span class="ai-math-nobreak"><math><mi>n</mi></math>,</span> the paper gives a number above which no total <math><mi>c</mi></math> can be an exception. That tells you where a search could stop. The number can be far too large for a computer to try every sum up to it.</p>
+<p>Andrew Sutherland <a href="https://math.mit.edu/~drew/abc/#EffectiveABC">reports successful checks</a> of the abc statements written for Lean, a computer program that checks each step of a proof.</p>
+      </article>
+    </main>
+  </body>
+</html>

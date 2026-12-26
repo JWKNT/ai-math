@@ -1,0 +1,25 @@
+<p>Find three whole numbers, which can be negative, that satisfy the equation below. At least one must be different from zero.</p>
+\[ 3x^3+4y^3+5z^3=0 \]
+<p>One way to look for an obstacle is to divide the left side by a small number and check the remainder. If the left side is zero, every division must leave remainder zero.</p>
+<p>For example, set \(x=y=1\). We need \(7+5z^3\) to give remainder zero. With \(z=1\), we get 12. That works for division by 2 or 4. It fails for 8.</p>
+<figure class="ai-math-side">
+<div class="table-scroll" data-scroll-region aria-label="Solutions for powers of two">
+<table class="ui-table">
+<thead><tr><th>Divide by</th><th>\(z\)</th><th>\(7+5z^3\)</th></tr></thead>
+<tbody>
+<tr><td>2</td><td>1</td><td>12</td></tr>
+<tr><td>4</td><td>1</td><td>12</td></tr>
+<tr><td>8</td><td>5</td><td>632</td></tr>
+<tr><td>16</td><td>13</td><td>10,992</td></tr>
+<tr><td>32</td><td>29</td><td>121,952</td></tr>
+</tbody></table>
+</div>
+<figcaption>Every value in the last column is a multiple of the first number in its row.</figcaption>
+</figure>
+<p>Change \(z\) to 5. Now the total is \(7+5\times125=632\), which equals \(8\times79\). The change preserves the previous answers because 5 still leaves remainder 1 after division by 4. The next choice, 13, leaves remainder 5 after division by 8. We can continue like this through every power of 2.</p>
+<p>Repeat this kind of test for each prime, a whole number above 1 divisible only by 1 and itself. For each prime we can choose a new triple. At least one entry must escape division by that prime. The choices for higher powers must agree with the earlier remainders. Also check that the equation has a solution with ordinary real numbers, which include numbers such as \(\sqrt{2}\).</p>
+<p>These are the <dfn>local tests</dfn>. The equation above, called the <a href="https://kconrad.math.uconn.edu/blurbs/gradnumthy/selmerexample.pdf">Selmer curve</a>, passes every one. Yet no triple of whole numbers gives an exact solution apart from three zeros. No fractions help either. Multiplying all three fractions by a common denominator would give a whole-number solution.</p>
+<p>There is a way to count failures of this kind. Start with an <dfn>elliptic curve</dfn>, a smooth curve with a rule for adding points and a chosen point that acts as zero. Consider other curves on which its points act as shifts. From any one point to any other there must be exactly one shift. We allow the coordinates needed to describe the points to go beyond fractions.</p>
+<p>On such a curve there need be no preferred starting point with fraction coordinates. If the curve has even one such point, choose it as zero. Then the shifts identify the curve with the original elliptic curve.</p>
+<p>Keep only the curves that pass all the local tests. Count two as the same if a reversible change defined over the fractions respects all the shifts. The resulting collection is the <dfn>Tate–Shafarevich group</dfn>. A group is a set with a rule for combining its members that also lets us undo each combination. Here the original curve represents the zero member. The Selmer curve represents a different member for its associated elliptic curve.</p>
+<p><a href="https://github.com/openai/math/blob/main/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/paper.pdf">OpenAI reports a proof of finiteness</a>, with <a href="https://math.mit.edu/~drew/openai-bsd/">independent checks</a> of the formal proof. For each fixed elliptic curve over the fractions, only finitely many different members occur. The paper also covers higher-dimensional versions of these curves over more general systems of numbers. The size can depend on the starting curve.</p>

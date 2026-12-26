@@ -1,0 +1,17 @@
+<p>Choose a whole number above 1 that only 1 and itself divide. Such a number is a <dfn>prime</dfn>. Start with the prime 5. Replace each number in a calculation by its remainder after division by 5. In this arithmetic \(4+3=2\), since 7 leaves remainder 2.</p>
+<p>Now use that arithmetic to count points on a curve.</p>
+\[ y^2+y=x^3-x \]
+<p>This is an <dfn>elliptic curve</dfn>. After adding \(1/4\) to both sides, the left side becomes a square. The right side has highest power 3, with no repeated roots. A root is a value where that side is zero. These conditions describe the kind of curve we will use over the fractions.</p>
+<figure class="ai-math-side">
+{{fig:prime-grid}}
+<figcaption>The seven pairs of remainders that satisfy the equation for 5. One extra point at infinity brings the count to eight.</figcaption>
+</figure>
+<p>At \(x=2\), the right side gives \(8-2=6\), with remainder 1. For \(y=0,1,2,3,4\), the left side gives remainders \(0,2,1,2,0\). Only \(y=2\) works. Repeat this for each possible \(x\). There are seven pairs in all. An elliptic curve also has a point at infinity, which brings the count to 8.</p>
+<p>For each prime \(p\) where the curve stays smooth, record the difference between \(p+1\) and the count. Smooth means that the curve has no crossing or sharp point, even if we enlarge the number system. Here we record \(6-8=-2\). For the prime 7 we get nine points, so we record \(8-9=-1\).</p>
+<p>A <dfn>function</dfn> is a rule that gives an output for each input. The curve’s <dfn>L-function</dfn> puts the information from all the primes into a single rule. At 5, for example, the recorded number \(-2\) gives the following factor in a product.</p>
+\[ \frac{1}{1+2t+5t^2} \]
+<p>For a positive whole input \(s\), put \(t=1/5^s\). At \(s=2\), that gives \(t=1/25\) and a factor of \(125/136\). The other primes have their own factors, with a separate rule where the curve loses smoothness.</p>
+<p>Mathematicians extend the function beyond the inputs where this product works. They also include extra factors that give it a symmetry. The result is the <dfn>completed L-function</dfn>.</p>
+<p>A <dfn>complex number</dfn> has the form \(a + bi\), where \(i^2 = -1\). It is a point on a flat map, with \(a\) across and \(b\) up. A zero is an input where the output is zero. <a href="https://github.com/openai/math/blob/main/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/paper.pdf">OpenAI reports that every zero has \(a=1\)</a> for every elliptic curve over the fractions. <a href="https://math.mit.edu/~drew/openai-bsd/">Independent checks</a> passed for the formal proof of this statement.</p>
+<p>The paper also gives a family of extensions. At a smooth prime, write the bottom of the factor as \((1-ut)(1-vt)\). To form the second <dfn>symmetric power</dfn>, replace the pair \(u,v\) by the three products \(u^2,uv,v^2\). For power \(m\), use each product with zero to \(m\) copies of \(u\) and enough copies of \(v\) to make \(m\) factors.</p>
+<p>In the paper’s coordinates, the reported line for power \(m\) is \(a=(m+1)/2\). The first three lines are at 1, \(3/2\) and 2. The <a href="../quasi-riemann-hypothesis/">ordinary Riemann hypothesis</a> concerns a different function, with its line at \(1/2\).</p>

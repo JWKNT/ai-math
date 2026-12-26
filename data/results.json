@@ -11,8 +11,8 @@
   },
   {
     "slug": "quasi-riemann-hypothesis",
-    "title": "Quasi-Riemann Hypothesis",
-    "description": "What the quasi-Riemann hypothesis says about the zeros of the zeta function and the primes."
+    "title": "Extended Riemann Hypothesis",
+    "description": "How the extended Riemann hypothesis locates the zeros of Dedekind zeta functions, including the ordinary Riemann zeta function."
   },
   {
     "slug": "kakeya-conjecture",
@@ -92,7 +92,7 @@
   {
     "slug": "sendov-conjecture",
     "title": "Sendov's Conjecture",
-    "description": "How far a zero of a polynomial can be from the nearest critical point."
+    "description": "How close a zero of a polynomial must be to a zero of its derivative, and what changes for higher derivatives."
   },
   {
     "slug": "crouzeix-conjecture",
@@ -106,8 +106,8 @@
   },
   {
     "slug": "borsuk-dimension-63",
-    "title": "Borsuk's Conjecture in Dimension 63",
-    "description": "What Borsuk's conjecture says, and what a set of 321 points in dimension 63 shows."
+    "title": "Borsuk's Conjecture",
+    "description": "How an infinite set in nine dimensions and a finite set of 321 points in 63 dimensions challenge a rule about diameter."
   },
   {
     "slug": "sphere-packing",
@@ -133,5 +133,130 @@
     "slug": "aaronson-ambainis",
     "title": "Aaronson–Ambainis Conjecture",
     "description": "Whether a quantum computer needs a promise about its input to beat an ordinary computer by far."
+  },
+  {
+    "slug": "abc-conjecture",
+    "title": "abc Conjecture",
+    "description": "How the different primes in a sum limit how large the answer can be."
+  },
+  {
+    "slug": "beals-conjecture",
+    "title": "Beal’s Conjecture",
+    "description": "Why the three bases must have a common prime factor when each exponent is at least three."
+  },
+  {
+    "slug": "erdos-mollin-walsh",
+    "title": "Erdős–Mollin–Walsh Conjecture",
+    "description": "How far apart three equally spaced powerful numbers must be."
+  },
+  {
+    "slug": "schanuels-conjecture",
+    "title": "Schanuel’s Conjecture",
+    "description": "How many numbers you can choose from a list and its exponentials to avoid polynomial relations."
+  },
+  {
+    "slug": "odd-zeta-values",
+    "title": "Odd Zeta Values",
+    "description": "How the sums of fractions made with odd powers relate to the number π."
+  },
+  {
+    "slug": "nagell-ljunggren-equation",
+    "title": "Nagell–Ljunggren Equation",
+    "description": "When a number written with only ones can be a whole number raised to a power."
+  },
+  {
+    "slug": "signed-catalan-equation",
+    "title": "Catalan’s Equation with Fractions",
+    "description": "Which two powers of fractions can add up to one when each power can take either sign."
+  },
+  {
+    "slug": "matrix-multiplication",
+    "title": "Matrix Multiplication Exponent",
+    "description": "Two orders of pencils illustrate how to multiply tables and what an exponent of nine fourths means."
+  },
+  {
+    "slug": "strongly-polynomial-linear-programming",
+    "title": "Strongly Polynomial Linear Programming",
+    "description": "Two inks and two shades of green explain the difference between counting constraints and counting digits."
+  },
+  {
+    "slug": "vp-and-vnp",
+    "title": "VP and VNP",
+    "description": "The ways to order lunch illustrate when a long sum has a short formula. Two AI labs report that some families have no short arithmetic circuit."
+  },
+  {
+    "slug": "finite-fourier-transforms",
+    "title": "Finite Fourier Transforms",
+    "description": "Four gate counts at a park show how a change of signs can give a total and three comparisons."
+  },
+  {
+    "slug": "invariant-subspace-problem",
+    "title": "Invariant Subspace Problem",
+    "description": "A line on a grid stays fixed as a set under a simple rule. A counterexample on endless lists has only the two unavoidable closed invariant subspaces."
+  },
+  {
+    "slug": "smooth-four-spheres",
+    "title": "Smooth 4D Poincaré Conjecture",
+    "description": "How two four-dimensional spaces can match continuously even when no smooth match works."
+  },
+  {
+    "slug": "knotted-two-spheres",
+    "title": "Knotted Two-Spheres",
+    "description": "How a surface in four dimensions can pass a test for an ordinary sphere and still be smoothly knotted."
+  },
+  {
+    "slug": "sunflower-conjecture",
+    "title": "Sunflower Conjecture",
+    "description": "How many cards you can collect before some share exactly the same items in every pair."
+  },
+  {
+    "slug": "polytope-diameter",
+    "title": "Polynomial Hirsch Conjecture",
+    "description": "How many steps a shortest trip along the edges of a solid shape can take."
+  },
+  {
+    "slug": "edge-reconstruction",
+    "title": "Graph Edge Reconstruction",
+    "description": "When drawings with one line missing reveal the original graph."
+  },
+  {
+    "slug": "erdos-hajnal-paths",
+    "title": "Erdős–Hajnal for Paths",
+    "description": "Why ruling out a row of friends forces a large group of mutual friends or strangers."
+  },
+  {
+    "slug": "birch-swinnerton-dyer",
+    "title": "Birch and Swinnerton-Dyer Conjecture",
+    "description": "How a count of independent points on an elliptic curve agrees with a count of factors at one."
+  },
+  {
+    "slug": "tate-shafarevich",
+    "title": "Tate–Shafarevich Groups",
+    "description": "Why an equation can pass every local test and still lack a solution in fractions."
+  },
+  {
+    "slug": "elliptic-curve-zeros",
+    "title": "Riemann Hypothesis for Elliptic Curves",
+    "description": "How counting points on a curve gives a function whose zeros lie on one line."
+  },
+  {
+    "slug": "tate-divisors",
+    "title": "Tate Conjecture for Divisors",
+    "description": "How counting points over finite fields can reveal independent families of curves on a surface."
+  },
+  {
+    "slug": "strong-bombieri-lang",
+    "title": "Strong Bombieri–Lang Conjecture",
+    "description": "How an exceptional set can contain all but finitely many points with fraction coordinates."
+  },
+  {
+    "slug": "hawking-page-transition",
+    "title": "Hawking–Page Transition",
+    "description": "How the sign of one term distinguishes a sudden change from a continuous one at weak interaction."
+  },
+  {
+    "slug": "spinless-modular-bootstrap",
+    "title": "Spinless Modular Bootstrap",
+    "description": "How much a symmetry can tell us about the first gap in the energy levels of a theory."
   }
 ]

@@ -1,0 +1,24 @@
+<p>The sum \(3 + 125 = 128\) uses only three primes. The number \(125\) is \(5 \times 5 \times 5\), and \(128\) is seven copies of \(2\) multiplied together. Keep just one copy of each prime in the sum. Multiply them and you get \(2 \times 3 \times 5 = 30\), much less than \(128\).</p>
+<p>A <dfn>prime</dfn> is a whole number above 1 that only 1 and itself divide. A prime that divides a whole number exactly is a <dfn>prime factor</dfn> of that number. The prime factors of \(12\) are \(2\) and \(3\), because \(12 = 2 \times 2 \times 3\).</p>
+<p>Write a sum of positive whole numbers as \(a + b = c\). Use only sums in which \(a\) and \(b\) have no prime factor in common. For example, \(6 + 10 = 16\) is out because both \(6\) and \(10\) have the factor \(2\).</p>
+<p>List the different prime factors of \(a\), \(b\) and \(c\) together. Multiply each prime once, however often it occurs. Call the result the <dfn>radical</dfn>, and write it as \(R\). The number \(1\) contributes no primes. In \(1 + 8 = 9\), the only primes are \(2\) from \(8\) and \(3\) from \(9\). So \(R = 6\).</p>
+<figure class="ai-math-side">
+<div class="table-scroll" data-scroll-region aria-label="Sums and the products of their distinct prime factors">
+<table class="ui-table">
+<thead><tr><th scope="col">Sum</th><th scope="col">Primes</th><th scope="col">\(R\)</th></tr></thead>
+<tbody>
+<tr><td>\(1+2=3\)</td><td>\(2,3\)</td><td>\(6\)</td></tr>
+<tr><td>\(1+8=9\)</td><td>\(2,3\)</td><td>\(6\)</td></tr>
+<tr><td>\(1+5=6\)</td><td>\(2,3,5\)</td><td>\(30\)</td></tr>
+<tr><td>\(3+125=128\)</td><td>\(2,3,5\)</td><td>\(30\)</td></tr>
+</tbody>
+</table>
+</div>
+<figcaption>Two sums can have the same radical and very different totals.</figcaption>
+</figure>
+<p>Sometimes \(c\) is larger than \(R\). The abc conjecture limits how often it can be much larger. To make that comparison precise, choose any positive whole number \(n\). Raise \(c\) to the power \(n\) and give \(R\) one extra power.</p>
+<p>Call the sum an exception if \(c^n\) is still larger than \(R^{n+1}\). The conjecture says that for each choice of \(n\), there are only finitely many exceptions. That means a complete list has an end, even if you allow sums of any size.</p>
+<p>Try \(n = 2\) on the first example, where \(c = 128\) and \(R = 30\). The square \(128^2\) gives \(16{,}384\). The cube \(30^3\) gives \(27{,}000\), so this sum stays off the list.</p>
+<p>Now take \(n = 3\). The cube \(128^3\) gives \(2{,}097{,}152\), while \(30^4\) gives \(810{,}000\). The same sum now counts as an exception. The list can grow when you increase \(n\).</p>
+<p>OpenAI <a href="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf">reports a proof of the conjecture</a> and a way to find a limit for each list. Given \(n\), the paper gives a number above which no total \(c\) can be an exception. That tells you where a search could stop. The number can be far too large for a computer to try every sum up to it.</p>
+<p>Andrew Sutherland <a href="https://math.mit.edu/~drew/abc/#EffectiveABC">reports successful checks</a> of the abc statements written for Lean, a computer program that checks each step of a proof.</p>

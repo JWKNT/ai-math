@@ -21,7 +21,7 @@
     <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
     <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261009-reading-folio">
     <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261105-math3">
-    <link rel="stylesheet" href="../assets/styles.css?v=20261225-neighbours">
+    <link rel="stylesheet" href="../assets/styles.css?v=20261225-research">
     <script src="https://jehlp.net/site-theme/v2/components.js?v=20261105-math3" defer></script>
   </head>
   <body data-site-tone="blue">
@@ -53,14 +53,14 @@
 </figure>
 <nav class="ai-math-more" data-pagefind-ignore aria-label="More in computation">
     <strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h5v14H2zM12 5v14M10 19h4M10 7l2-2M17 5h5v14h-5z"/></svg>More in computation</strong>
-    <a href="../hilberts-tenth-problem/"><span>Hilbert's Tenth Problem</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
-<a href="../multiplication-below-n-log-n/"><span>Multiplying Faster Than n log n</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
-<a href="../quantum-parallel-repetition/"><span>Quantum Parallel Repetition</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+    <a href="../unique-games/"><span>Unique Games Conjecture</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../vp-and-vnp/"><span>VP and VNP</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../finite-fourier-transforms/"><span>Finite Fourier Transforms</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
   </nav></div>
 <p>The <dfn>Exponential Time Hypothesis</dfn> says that this cannot be fixed. It says that some number above 1 exists, such as 1.1 or 1.01, with this property. Every possible method must multiply the work by at least that number for each new switch, on the hardest puzzles.</p>
 <p>Researchers used the hypothesis as a working assumption, to show that other problems are hard. The argument goes like this: if that problem had a fast method, then 3-SAT would have a method faster than the hypothesis allows.</p>
-<p><a href="https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf">OpenAI</a> and <a href="https://github.com/anthropics/formal-math/blob/main/eth/paper.pdf">Anthropic</a> each report that the hypothesis is false. Each gives a method whose multiplier is not fixed. As puzzles grow, the multiplier for each new switch keeps falling toward 1. So no number above 1 can be a limit. Both methods also count how many settings work, not only whether one exists.</p>
-<p>This does not help anyone solve real puzzles. The gain appears only for enormous inputs. Anthropic calculates that its method beats trying every setting only above <math><msup><mn>10</mn><mrow><mn>10</mn><mspace width="0.1667em"></mspace><mn>000</mn></mrow></msup></math> switches, when there are 5 rules per switch. That is a 1 followed by 10,000 zeros. The observable universe has only about <math><msup><mn>10</mn><mn>80</mn></msup></math> atoms.</p>
+<p><a href="https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf">OpenAI</a> and <a href="https://github.com/anthropics/formal-math/blob/main/eth/paper.pdf">Anthropic</a> each report that the hypothesis is false. Each reports a method that eventually beats every fixed multiplier above 1. The number of switches needed for the improvement depends on the multiplier. Both methods also count how many settings work. <a href="https://github.com/anthropics/formal-math/tree/main/eth">Anthropic also gives a proof in Lean</a>, a computer program that checks each step of a proof.</p>
+<p>The estimated gain appears only for enormous inputs. Anthropic calculates that its method beats trying every setting only above <math><msup><mn>10</mn><mrow><mn>10</mn><mspace width="0.1667em"></mspace><mn>000</mn></mrow></msup></math> switches, when there are 5 rules per switch. That is a 1 followed by 10,000 zeros. The observable universe has only about <math><msup><mn>10</mn><mn>80</mn></msup></math> atoms.</p>
 <p>It also does not settle the famous question of P versus NP. For <math><mi>n</mi></math> switches, that question asks for a method with work like <math><msup><mi>n</mi><mn>2</mn></msup></math> or <span class="ai-math-nobreak"><math><msup><mi>n</mi><mn>3</mn></msup></math>,</span> or any other fixed power of <span class="ai-math-nobreak"><math><mi>n</mi></math>.</span> The new methods are still far slower than that.</p>
       </article>
     </main>

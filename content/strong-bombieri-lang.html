@@ -1,0 +1,23 @@
+<p>Try to write a sum of two fifth powers in two ways.</p>
+\[ x^5+y^5=z^5+w^5 \]
+<p>There are easy ways to make the two sides equal. Choose \(x=z\) and \(y=w\). For example, \(1^5+2^5=33\) on both sides. We can also exchange the two numbers on the right. A third choice is to put opposite numbers on each side, so both sums are zero.</p>
+<figure class="ai-math-side">
+<div class="table-scroll" data-scroll-region aria-label="Three families of solutions">
+<table class="ui-table">
+<thead><tr><th>\(x,y\)</th><th>\(z,w\)</th><th>Both sums</th></tr></thead>
+<tbody>
+<tr><td>1, 2</td><td>1, 2</td><td>33</td></tr>
+<tr><td>2, 3</td><td>3, 2</td><td>275</td></tr>
+<tr><td>1, −1</td><td>3, −3</td><td>0</td></tr>
+</tbody></table>
+</div>
+<figcaption>Each row gives a point on a different line of solutions. The lines can meet.</figcaption>
+</figure>
+<p>Allow fractions as well. If we multiply all four entries by 2, both sums multiply by \(2^5=32\). An equality stays true. More generally, count two lists as the same point if one common nonzero factor takes one list to the other. Exclude the list of four zeros.</p>
+<p>This way of counting gives a <dfn>projective surface</dfn>. For instance, whenever \(w\) is nonzero, divide all the entries by \(w\). Three numbers remain to choose, with one equation between them. We also keep the points with \(w=0\).</p>
+<p>The first easy family now gives a line of points. All but one of them have the form \((t,1,t,1)\), with \(t\) any fraction. The missing point is \((1,0,1,0)\). The second and third families give two more lines. So even with the rule about common factors there are infinitely many points.</p>
+<p>The <dfn>strong Bombieri–Lang conjecture</dfn> asks where an infinite supply of points can occur. It applies to shapes called <dfn>varieties of general type</dfn>.</p>
+<p>For the surfaces here there is a simple test. Use a single equation in four coordinates. Each term must have the same total power, as in \(x^3y^2\) and \(w^5\). The surface must be smooth, with no singular points even when we allow all roots of equations. In this setting, total power 5 or more gives general type.</p>
+<p>The conjecture says that removing a smaller part of the surface leaves only finitely many points with fraction coordinates. Additional equations specify the part to remove. On a surface, the removed part consists of finitely many curves and possibly individual points. It must contain all three lines in the example. The result alone does not say that these are the only curves to remove.</p>
+<p>There is an important order to the choices. Choose the smaller part first. Then enlarge the fractions, for example by allowing all numbers \(a+b\sqrt{2}\) with \(a,b\) fractions. We can do arithmetic with these numbers, including division by any nonzero one. The same removed part must still leave only finitely many points with coordinates in this larger system.</p>
+<p><a href="https://github.com/openai/math/blob/main/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf">OpenAI reports a proof</a> that works even when we adjoin any finite list of numbers and allow all four arithmetic operations. The finite count can change with the list. The paper gives no general procedure for finding the exceptional part or listing the points that remain.</p>

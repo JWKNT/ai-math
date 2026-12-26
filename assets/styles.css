@@ -164,3 +164,15 @@
     .result-example :is(th, td) { padding: .4rem; }
   }
 }
+
+/* A long word in a result title can exceed the frame at double text size. */
+.ai-math-article h1, .site-header .site-title { overflow-wrap:anywhere; }
+
+/* Leave the mark and utility buttons on the first line when text zoom
+   would otherwise squeeze the site name down to a letter per line. */
+.site-header.site-header--identity { container: math-header / inline-size; }
+@container math-header (width < 19rem) {
+  .site-header > .site-brand { flex-wrap: wrap; padding-inline-end: 0; gap: .25rem; }
+  .site-header .site-mark { align-self: center; }
+  .site-header .site-title { flex: 0 0 100%; }
+}

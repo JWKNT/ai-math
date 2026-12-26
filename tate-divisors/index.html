@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="How counting points over finite fields can reveal independent families of curves on a surface.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Tate Conjecture for Divisors">
+    <meta property="og:description" content="How counting points over finite fields can reveal independent families of curves on a surface.">
+    <meta property="og:url" content="https://jehlp.net/ai-math/tate-divisors/">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/ai-math.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The AI Math Results symbol">
+    <meta name="twitter:card" content="summary">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/ai-math/tate-divisors/">
+    <title>Tate Conjecture for Divisors · AI Math Results · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/ai-math.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261009-reading-folio">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261105-math3">
+    <link rel="stylesheet" href="../assets/styles.css?v=20261225-research">
+    <script src="https://jehlp.net/site-theme/v2/components.js?v=20261105-math3" defer></script>
+  </head>
+  <body data-site-tone="blue">
+    <a class="skip-link" href="#explainer">Skip to the explanation</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/ai-math.png" width="32" height="32" alt=""><span class="site-title">AI Math Results</span></div>
+      <nav aria-label="Site links"><a href="../">All results</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="explainer" class="ai-math-shell" tabindex="-1">
+      <article class="prose ai-math-article">
+        <h1>Tate Conjecture for Divisors</h1>
+<p>Consider a grid that has five possible values for each coordinate. Add one extra choice, called infinity, to each list. The new grid has <math><mrow><mn>6</mn><mo>×</mo><mn>6</mn><mo>=</mo><mn>36</mn></mrow></math> points. It also has two natural families of lines, the rows and the columns. Both facts appear in one calculation.</p>
+<div class="ai-math-margin"><figure class="ai-math-side">
+<svg viewBox="0 0 350 278" role="img" aria-label="Six rows and six columns. Column two and row three are highlighted and share a single point." preserveAspectRatio="xMinYMin meet"><line class="fig-guide" x1="64" y1="22" x2="64" y2="242"/><line class="fig-guide" x1="64" y1="242" x2="284" y2="242"/><text class="fig-label" x="64" y="268" text-anchor="middle">0</text><text class="fig-label" x="46" y="246" text-anchor="middle">0</text><line class="fig-guide" x1="108" y1="22" x2="108" y2="242"/><line class="fig-guide" x1="64" y1="198" x2="284" y2="198"/><text class="fig-label" x="108" y="268" text-anchor="middle">1</text><text class="fig-label" x="46" y="202" text-anchor="middle">1</text><line class="fig-guide" x1="152" y1="22" x2="152" y2="242"/><line class="fig-guide" x1="64" y1="154" x2="284" y2="154"/><text class="fig-label" x="152" y="268" text-anchor="middle">2</text><text class="fig-label" x="46" y="158" text-anchor="middle">2</text><line class="fig-guide" x1="196" y1="22" x2="196" y2="242"/><line class="fig-guide" x1="64" y1="110" x2="284" y2="110"/><text class="fig-label" x="196" y="268" text-anchor="middle">3</text><text class="fig-label" x="46" y="114" text-anchor="middle">3</text><line class="fig-guide" x1="240" y1="22" x2="240" y2="242"/><line class="fig-guide" x1="64" y1="66" x2="284" y2="66"/><text class="fig-label" x="240" y="268" text-anchor="middle">4</text><text class="fig-label" x="46" y="70" text-anchor="middle">4</text><line class="fig-guide" x1="284" y1="22" x2="284" y2="242"/><line class="fig-guide" x1="64" y1="22" x2="284" y2="22"/><text class="fig-label" x="284" y="268" text-anchor="middle">∞</text><text class="fig-label" x="46" y="26" text-anchor="middle">∞</text><line class="fig-accent" x1="64" y1="110" x2="284" y2="110"/><line class="fig-accent" x1="152" y1="242" x2="152" y2="22"/><circle class="fig-grid" cx="64" cy="242" r="2.8"/><circle class="fig-grid" cx="64" cy="198" r="2.8"/><circle class="fig-grid" cx="64" cy="154" r="2.8"/><circle class="fig-dot-accent" cx="64" cy="110" r="5"/><circle class="fig-grid" cx="64" cy="66" r="2.8"/><circle class="fig-grid" cx="64" cy="22" r="2.8"/><circle class="fig-grid" cx="108" cy="242" r="2.8"/><circle class="fig-grid" cx="108" cy="198" r="2.8"/><circle class="fig-grid" cx="108" cy="154" r="2.8"/><circle class="fig-dot-accent" cx="108" cy="110" r="5"/><circle class="fig-grid" cx="108" cy="66" r="2.8"/><circle class="fig-grid" cx="108" cy="22" r="2.8"/><circle class="fig-dot-accent" cx="152" cy="242" r="5"/><circle class="fig-dot-accent" cx="152" cy="198" r="5"/><circle class="fig-dot-accent" cx="152" cy="154" r="5"/><circle class="fig-dot-accent" cx="152" cy="110" r="5"/><circle class="fig-dot-accent" cx="152" cy="66" r="5"/><circle class="fig-dot-accent" cx="152" cy="22" r="5"/><circle class="fig-grid" cx="196" cy="242" r="2.8"/><circle class="fig-grid" cx="196" cy="198" r="2.8"/><circle class="fig-grid" cx="196" cy="154" r="2.8"/><circle class="fig-dot-accent" cx="196" cy="110" r="5"/><circle class="fig-grid" cx="196" cy="66" r="2.8"/><circle class="fig-grid" cx="196" cy="22" r="2.8"/><circle class="fig-grid" cx="240" cy="242" r="2.8"/><circle class="fig-grid" cx="240" cy="198" r="2.8"/><circle class="fig-grid" cx="240" cy="154" r="2.8"/><circle class="fig-dot-accent" cx="240" cy="110" r="5"/><circle class="fig-grid" cx="240" cy="66" r="2.8"/><circle class="fig-grid" cx="240" cy="22" r="2.8"/><circle class="fig-grid" cx="284" cy="242" r="2.8"/><circle class="fig-grid" cx="284" cy="198" r="2.8"/><circle class="fig-grid" cx="284" cy="154" r="2.8"/><circle class="fig-dot-accent" cx="284" cy="110" r="5"/><circle class="fig-grid" cx="284" cy="66" r="2.8"/><circle class="fig-grid" cx="284" cy="22" r="2.8"/><circle class="fig-open" cx="152" cy="110" r="7"/><circle class="fig-dot" cx="152" cy="110" r="3.5"/></svg>
+<figcaption>A row and a column meet once. The symbol <math><mi>∞</mi></math> marks the extra choice on each axis.</figcaption>
+</figure>
+<nav class="ai-math-more" data-pagefind-ignore aria-label="More in geometry">
+    <strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20 13 3l8 17ZM8 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0"/></svg>More in geometry</strong>
+    <a href="../unit-distance-problem/"><span>Unit Distance Problem</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../borsuk-dimension-63/"><span>Borsuk's Conjecture</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../ehrhart-volume/"><span>Ehrhart Volume Conjecture</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+  </nav></div>
+<p>The five values are the remainders <math><mn>0,1,2,3,4</mn></math> after division by 5. We can add, subtract and multiply them. We can even divide by any nonzero value. For example, dividing 1 by 2 gives 3, because <math><mrow><mn>2</mn><mo>×</mo><mn>3</mn></mrow></math> has remainder 1. A finite system of numbers with these rules is a <dfn>finite field</dfn>.</p>
+<p>A <dfn>projective line</dfn> consists of the numbers in the field and the extra point at infinity. Our surface is a pair of projective lines. Each point on the surface specifies a point on each line.</p>
+<p>There are larger fields that contain the five values and preserve their arithmetic. Their sizes are <math><mrow><mn>5</mn><mo separator="true">,</mo><msup><mn>5</mn><mn>2</mn></msup><mo separator="true">,</mo><msup><mn>5</mn><mn>3</mn></msup></mrow></math> and so on. The field with 25 elements uses a different rule from taking remainders after division by 25. In the latter system, <math><mrow><mn>5</mn><mo>×</mo><mn>5</mn></mrow></math> gives zero, so division by 5 fails.</p>
+<p>Write <math><mi>q</mi></math> for the size of one of the fields. The number of points on our surface is</p>
+<div class="ui-equation" data-scroll-region data-scroll-noun="of the formula" aria-label="Formula"><math display="block" class="tml-display" style="display:block math;"><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>q</mi><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>q</mi><mn class="tml-med-pad">2</mn></msup><mo>+</mo><mn>2</mn><mi>q</mi><mo>+</mo><mn>1.</mn></mrow></math></div>
+<p>At <math><mrow><mi>q</mi><mo>=</mo><mn>25</mn></mrow></math> we get <math><mrow><mn>625</mn><mo>+</mo><mn>50</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>676</mn></mrow></math> points. The middle term supplies two copies of <span class="ai-math-nobreak"><math><mi>q</mi></math>,</span> one for each family of lines.</p>
+<p>The geometric count takes more care. On a smooth surface, a <dfn>divisor</dfn> is a combination of curves. Give each curve a whole-number weight, which can be negative. We can add these combinations and subtract them. Two combinations count alike if they have the same intersection numbers with every test curve. For curves that cross cleanly, the intersection number simply counts the crossings, with their weights.</p>
+<p>On our surface every row counts alike. Each meets a column once, and different rows miss each other. The columns give another independent choice. Even a diagonal gives no third choice. It has the same intersection numbers as a row plus a column. In this example two independent choices suffice for every divisor.</p>
+<p>For a general surface, the point count can have many more terms. Mathematicians collect the counts over all the larger fields in a <dfn>zeta function</dfn>. A <dfn>function</dfn> is a rule that gives an output for each input. In one standard form, every copy of the middle term in our example contributes a factor <span class="ai-math-nobreak"><math><mrow><mn>1</mn><mi>/</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>−</mo><mn>5</mn><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>,</span> where <math><mi>t</mi></math> is the input.</p>
+<p>Count how many copies of <math><mrow><mn>1</mn><mo>−</mo><mn>5</mn><mi>t</mi></mrow></math> remain in the denominator after cancellation. Here there are two. This count is the <dfn>order of the pole</dfn> at <span class="ai-math-nobreak"><math><mrow><mi>t</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>5</mn></mrow></math>.</span> For a starting field of size <span class="ai-math-nobreak"><math><mi>b</mi></math>,</span> use <math><mrow><mn>1</mn><mo>−</mo><mi>b</mi><mi>t</mi></mrow></math> instead.</p>
+<p><a href="https://github.com/openai/math/blob/main/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/paper.pdf">OpenAI reports that the two counts agree</a> for every smooth projective surface over a finite field. These are surfaces given by equations, with the points at infinity included and no singular points. Count only divisor combinations defined over the starting field. This is the surface case of the Tate conjecture for divisors. <a href="https://math.mit.edu/~drew/openai-bsd/">Independent checks</a> passed for the formal surface result.</p>
+      </article>
+    </main>
+  </body>
+</html>

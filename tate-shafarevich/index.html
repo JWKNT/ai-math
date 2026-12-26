@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Why an equation can pass every local test and still lack a solution in fractions.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Tate–Shafarevich Groups">
+    <meta property="og:description" content="Why an equation can pass every local test and still lack a solution in fractions.">
+    <meta property="og:url" content="https://jehlp.net/ai-math/tate-shafarevich/">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/ai-math.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The AI Math Results symbol">
+    <meta name="twitter:card" content="summary">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/ai-math/tate-shafarevich/">
+    <title>Tate–Shafarevich Groups · AI Math Results · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/ai-math.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261009-reading-folio">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261105-math3">
+    <link rel="stylesheet" href="../assets/styles.css?v=20261225-research">
+    <script src="https://jehlp.net/site-theme/v2/components.js?v=20261105-math3" defer></script>
+  </head>
+  <body data-site-tone="blue">
+    <a class="skip-link" href="#explainer">Skip to the explanation</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/ai-math.png" width="32" height="32" alt=""><span class="site-title">AI Math Results</span></div>
+      <nav aria-label="Site links"><a href="../">All results</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="explainer" class="ai-math-shell" tabindex="-1">
+      <article class="prose ai-math-article">
+        <h1>Tate–Shafarevich Groups</h1>
+<p>Find three whole numbers, which can be negative, that satisfy the equation below. At least one must be different from zero.</p>
+<div class="ui-equation" data-scroll-region data-scroll-noun="of the formula" aria-label="Formula"><math display="block" class="tml-display" style="display:block math;"><mrow><mn>3</mn><msup><mi>x</mi><mn class="tml-sml-pad">3</mn></msup><mo>+</mo><mn>4</mn><msup><mi>y</mi><mn class="tml-sml-pad">3</mn></msup><mo>+</mo><mn>5</mn><msup><mi>z</mi><mn class="tml-sml-pad">3</mn></msup><mo>=</mo><mn>0</mn></mrow></math></div>
+<p>One way to look for an obstacle is to divide the left side by a small number and check the remainder. If the left side is zero, every division must leave remainder zero.</p>
+<p>For example, set <span class="ai-math-nobreak"><math><mrow><mi>x</mi><mo>=</mo><mi>y</mi><mo>=</mo><mn>1</mn></mrow></math>.</span> We need <math><mrow><mn>7</mn><mo>+</mo><mn>5</mn><msup><mi>z</mi><mn class="tml-sml-pad">3</mn></msup></mrow></math> to give remainder zero. With <span class="ai-math-nobreak"><math><mrow><mi>z</mi><mo>=</mo><mn>1</mn></mrow></math>,</span> we get 12. That works for division by 2 or 4. It fails for 8.</p>
+<div class="ai-math-margin"><figure class="ai-math-side">
+<div class="table-scroll" data-scroll-region aria-label="Solutions for powers of two">
+<table class="ui-table">
+<thead><tr><th>Divide by</th><th><math><mi>z</mi></math></th><th><math><mrow><mn>7</mn><mo>+</mo><mn>5</mn><msup><mi>z</mi><mn class="tml-sml-pad">3</mn></msup></mrow></math></th></tr></thead>
+<tbody>
+<tr><td>2</td><td>1</td><td>12</td></tr>
+<tr><td>4</td><td>1</td><td>12</td></tr>
+<tr><td>8</td><td>5</td><td>632</td></tr>
+<tr><td>16</td><td>13</td><td>10,992</td></tr>
+<tr><td>32</td><td>29</td><td>121,952</td></tr>
+</tbody></table>
+</div>
+<figcaption>Every value in the last column is a multiple of the first number in its row.</figcaption>
+</figure>
+<nav class="ai-math-more" data-pagefind-ignore aria-label="More in number theory">
+    <strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4 4 20M15 4l-3 16M2 10l18-2M1 16l18-2"/></svg>More in number theory</strong>
+    <a href="../birch-swinnerton-dyer/"><span>Birch and Swinnerton-Dyer Conjecture</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../elliptic-curve-zeros/"><span>Riemann Hypothesis for Elliptic Curves</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../tate-divisors/"><span>Tate Conjecture for Divisors</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+  </nav></div>
+<p>Change <math><mi>z</mi></math> to 5. Now the total is <span class="ai-math-nobreak"><math><mrow><mn>7</mn><mo>+</mo><mn>5</mn><mo>×</mo><mn>125</mn><mo>=</mo><mn>632</mn></mrow></math>,</span> which equals <span class="ai-math-nobreak"><math><mrow><mn>8</mn><mo>×</mo><mn>79</mn></mrow></math>.</span> The change preserves the previous answers because 5 still leaves remainder 1 after division by 4. The next choice, 13, leaves remainder 5 after division by 8. We can continue like this through every power of 2.</p>
+<p>Repeat this kind of test for each prime, a whole number above 1 divisible only by 1 and itself. For each prime we can choose a new triple. At least one entry must escape division by that prime. The choices for higher powers must agree with the earlier remainders. Also check that the equation has a solution with ordinary real numbers, which include numbers such as <span class="ai-math-nobreak"><math><msqrt><mn>2</mn></msqrt></math>.</span></p>
+<p>These are the <dfn>local tests</dfn>. The equation above, called the <a href="https://kconrad.math.uconn.edu/blurbs/gradnumthy/selmerexample.pdf">Selmer curve</a>, passes every one. Yet no triple of whole numbers gives an exact solution apart from three zeros. No fractions help either. Multiplying all three fractions by a common denominator would give a whole-number solution.</p>
+<p>There is a way to count failures of this kind. Start with an <dfn>elliptic curve</dfn>, a smooth curve with a rule for adding points and a chosen point that acts as zero. Consider other curves on which its points act as shifts. From any one point to any other there must be exactly one shift. We allow the coordinates needed to describe the points to go beyond fractions.</p>
+<p>On such a curve there need be no preferred starting point with fraction coordinates. If the curve has even one such point, choose it as zero. Then the shifts identify the curve with the original elliptic curve.</p>
+<p>Keep only the curves that pass all the local tests. Count two as the same if a reversible change defined over the fractions respects all the shifts. The resulting collection is the <dfn>Tate–Shafarevich group</dfn>. A group is a set with a rule for combining its members that also lets us undo each combination. Here the original curve represents the zero member. The Selmer curve represents a different member for its associated elliptic curve.</p>
+<p><a href="https://github.com/openai/math/blob/main/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/paper.pdf">OpenAI reports a proof of finiteness</a>, with <a href="https://math.mit.edu/~drew/openai-bsd/">independent checks</a> of the formal proof. For each fixed elliptic curve over the fractions, only finitely many different members occur. The paper also covers higher-dimensional versions of these curves over more general systems of numbers. The size can depend on the starting curve.</p>
+      </article>
+    </main>
+  </body>
+</html>

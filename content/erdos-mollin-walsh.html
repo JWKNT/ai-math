@@ -1,0 +1,15 @@
+<p>The numbers \(8\) and \(9\) sit next to each other. One is \(2 \times 2 \times 2\), and the other is \(3 \times 3\). In each number, every prime that occurs appears at least twice. Neither neighbor on the outside, \(7\) or \(10\), has this property.</p>
+<p>A <dfn>prime</dfn> is a whole number above 1 that only 1 and itself divide. Every whole number above \(1\) can be written as a product of primes. Each prime in that product is a <dfn>prime factor</dfn>.</p>
+<p>A positive whole number is <dfn>powerful</dfn> if each of its prime factors occurs at least twice in that product. The number \(1\) counts as powerful because it has no prime factors at all.</p>
+<p>Take \(72\). Divide by \(2\) three times to get \(36\), then \(18\), then \(9\). The \(9\) splits into two copies of \(3\). Both primes occur at least twice, so \(72\) is powerful.</p>
+<p>Now divide \(72\) by \(3\) to get \(24\). All three copies of \(2\) remain, but only one copy of \(3\) remains. That single copy rules out \(24\).</p>
+<figure class="ai-math-side">
+{{fig:arith-powerful}}
+<figcaption>Each outline groups copies of one prime. A single copy rules out that row.</figcaption>
+</figure>
+<p>Every square of a positive whole number is powerful. When you square a number, you multiply two copies of it together. Each prime factor in the first copy appears again in the second. A powerful number can also fall between squares. For example, \(8\) lies between \(2^2\) and \(3^2\).</p>
+<p>The Erdős–Mollin–Walsh conjecture says that no three positive whole numbers in a row are all powerful. A pair can occur even far from \(8\) and \(9\). The figure shows a pair at \(288\) and \(289\). The conjecture says that wherever you find such a pair, the run stops there.</p>
+<p>For \(288\), multiply five copies of \(2\) to get \(32\), then multiply by \(3\) twice. Its neighbor \(289\) is the square of \(17\). At the ends, \(287\) has just one copy of \(7\), and \(290\) has just one copy of \(5\).</p>
+<p>OpenAI <a href="https://github.com/openai/math/blob/main/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/paper.pdf">reports a proof</a> that also covers a gap of two. This means you cannot find three powerful numbers by starting at any positive whole number and adding \(2\) twice. In \(4, 6, 8\), for example, both ends are powerful, but \(6\) has just one copy each of \(2\) and \(3\).</p>
+<p>With a larger gap you can succeed. Start at \(1\), add \(24\) to get \(25\), and add \(24\) again to get \(49\). All three are squares.</p>
+<p>The paper also reports a limit on the size of the middle number for each fixed positive gap. So even for a gap that works, such as \(24\), only finitely many starting numbers can work. Each gap can have its own limit.</p>

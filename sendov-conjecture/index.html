@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="How far a zero of a polynomial can be from the nearest critical point.">
+    <meta name="description" content="How close a zero of a polynomial must be to a zero of its derivative, and what changes for higher derivatives.">
     <meta property="og:type" content="article">
     <meta property="og:title" content="Sendov's Conjecture">
-    <meta property="og:description" content="How far a zero of a polynomial can be from the nearest critical point.">
+    <meta property="og:description" content="How close a zero of a polynomial must be to a zero of its derivative, and what changes for higher derivatives.">
     <meta property="og:url" content="https://jehlp.net/ai-math/sendov-conjecture/">
     <meta property="og:site_name" content="jehlp.net">
     <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/ai-math.png">
@@ -21,7 +21,7 @@
     <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
     <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261009-reading-folio">
     <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261105-math3">
-    <link rel="stylesheet" href="../assets/styles.css?v=20261225-neighbours">
+    <link rel="stylesheet" href="../assets/styles.css?v=20261225-research">
     <script src="https://jehlp.net/site-theme/v2/components.js?v=20261105-math3" defer></script>
   </head>
   <body data-site-tone="blue">
@@ -42,15 +42,17 @@
 </figure>
 <nav class="ai-math-more" data-pagefind-ignore aria-label="More in analysis">
     <strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 15C5 15 6 4 9 4s3 16 6 16 4-10 7-10M2 12h20"/></svg>More in analysis</strong>
-    <a href="../connes-rigidity/"><span>Connes Rigidity Conjecture</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+    <a href="../spinless-modular-bootstrap/"><span>Spinless Modular Bootstrap</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../connes-rigidity/"><span>Connes Rigidity Conjecture</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
 <a href="../crouzeix-conjecture/"><span>Crouzeix's Conjecture</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
-<a href="../kakeya-conjecture/"><span>Kakeya Conjecture in All Dimensions</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
   </nav></div>
 <p><dfn>Sendov's conjecture</dfn> says this. If all the zeros of a polynomial lie in the unit disk, then each zero has a critical point within distance 1 of it. Any two points in the unit disk are at most 2 apart, so the limit of 1 is a real restriction.</p>
 <p>The limit of 1 cannot go lower. Take <span class="ai-math-nobreak"><math><mrow><mi>p</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mi>z</mi><mi class="tml-sml-pad">n</mi></msup><mo>−</mo><mn>1</mn></mrow></math>.</span> Its zeros are <math><mi>n</mi></math> evenly spaced points on the edge of the unit disk. Its derivative is <span class="ai-math-nobreak"><math><mrow><mi>n</mi><msup><mi>z</mi><mrow class="tml-sml-pad"><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msup></mrow></math>,</span> so its only critical point is the origin. So each zero is exactly 1 from the nearest critical point.</p>
 <p>An older theorem says more about where critical points lie. Stretch a loop around all the zeros, and every critical point lies inside that loop. This does not settle the question, because a zero at a far corner could still be far from all of them. Proofs existed for polynomials with highest power up to 8, and for very large powers, but not for the range between.</p>
 <p><a href="https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/">Terence Tao's account</a> reports that Lech Mazur used an AI tool to prove the conjecture for all powers, with a proof checked in Lean. Lean is a computer program that checks each step of a proof. Tao then simplified the argument, and Tao's <a href="https://github.com/teorth/sendov">Lean version</a> has about 15,000 lines, against about 90,000 before.</p>
 <p>Tao reports that the proof uses little beyond the fact that a polynomial with highest power <math><mi>n</mi></math> has <math><mi>n</mi></math> zeros. It also gives a stronger result. The distance reaches exactly 1 only for a multiple of <span class="ai-math-nobreak"><math><mrow><msup><mi>z</mi><mi class="tml-sml-pad">n</mi></msup><mo>−</mo><msup><mi>a</mi><mi>n</mi></msup></mrow></math>,</span> with the zero <math><mi>a</mi></math> on the edge of the disk.</p>
+<p>We can take the derivative again. <a href="https://arxiv.org/abs/2611.23039">Ismoilov, Li, Rakhimov and Tan report a result</a> for every number of repetitions below <span class="ai-math-nobreak"><math><mi>n</mi></math>.</span> After <math><mi>s</mi></math> steps, each original zero lies within <math><mrow><mn>2</mn><mi>s</mi><mi>/</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>s</mi><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math> of a zero of the new polynomial.</p>
+<p>At one step this gives 1, as before. At two steps the distance can reach <span class="ai-math-nobreak"><math><mrow><mn>4</mn><mi>/</mi><mn>3</mn></mrow></math>.</span> Take <span class="ai-math-nobreak"><math><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow></math>.</span> Its second derivative is <span class="ai-math-nobreak"><math><mrow><mn>6</mn><mi>z</mi><mo>+</mo><mn>2</mn></mrow></math>,</span> with its only zero at <span class="ai-math-nobreak"><math><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mi>/</mi><mn>3</mn></mrow></math>.</span> The original zero at 1 is exactly <math><mrow><mn>4</mn><mi>/</mi><mn>3</mn></mrow></math> away.</p>
       </article>
     </main>
   </body>

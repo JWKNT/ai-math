@@ -1,7 +1,9 @@
 <p>A <dfn>matrix</dfn> is a table of numbers. A square matrix acts on a list of numbers, called a vector. Here is one, which sends the vector \((x, y)\) to \((100y, 0)\):</p>
 \[ A = \begin{pmatrix} 0 &amp; 100 \\ 0 &amp; 0 \end{pmatrix} \]
 <p>The <dfn>norm</dfn> of a matrix, written \(\|A\|\), is the largest factor by which it stretches the length of a vector. Here \(\|A\| = 100\), because \((0, 1)\) goes to \((100, 0)\).</p>
-<p>A <dfn>polynomial</dfn> is a formula that only adds and multiplies numbers and variables. You can put a matrix into one. If \(p(z) = z^2 + 3z + 2\), then \(p(A) = A^2 + 3A + 2I\). Here \(A^2\) means "apply \(A\) twice", and \(I\) is the matrix that changes nothing. The question is how large \(\|p(A)\|\) can be. For a large matrix, this is hard to calculate directly.</p>
+<p>A <dfn>polynomial</dfn> is a formula that only adds and multiplies numbers and variables. You can put a matrix into one. For example, take \(p(z) = z^2 + 3z + 2\). This gives</p>
+\[ p(A) = A^2 + 3A + 2I. \]
+<p>Here \(A^2\) means "apply \(A\) twice", and \(I\) is the matrix that changes nothing. The question is how large \(\|p(A)\|\) can be. For a large matrix, this is hard to calculate directly.</p>
 <p>The first guess is to look at the <dfn>eigenvalues</dfn>. An eigenvalue is a number \(\lambda\), the Greek letter lambda, with \(Av = \lambda v\) for some nonzero vector \(v\), so \(A\) only rescales \(v\). But eigenvalues can miss the size of a matrix. The matrix above has only the eigenvalue 0, yet it stretches a vector by 100.</p>
 <figure class="ai-math-side">
 {{fig:numerical-range}}
@@ -14,3 +16,6 @@
 <p>Here \(|p(z)|\) is the distance from 0 to \(p(z)\) on the map, and \(\max\) means the largest value over the region. So the right side uses \(p\) as an ordinary formula. Take its largest size over the region, then double it. So a question about a large table becomes a question about one formula on one region.</p>
 <p>The factor 2 cannot go lower. Use the matrix above with \(p(z) = z\). Then \(\|p(A)\| = 100\), and the largest \(|z|\) on the disk is 50. Earlier proofs reached a factor of 11.08, and then \(1 + \sqrt{2}\), which is about 2.414.</p>
 <p><a href="https://alextownsend.net/essays/SIAMNews_CrouzeixConjecture.pdf">Alex Townsend and Anne Greenbaum report</a> that Shanmu Jin posted a proof, whose key step came from a long run of GPT-5.6 Sol. They and Michel Crouzeix checked the proof and believe that it is correct. <a href="https://arxiv.org/abs/2608.03841">Emiel Lorist and Felix Schwenninger</a> posted a separate proof of five pages, and they used the same model to explore strategies.</p>
+<p>There is a stronger question. Put a different polynomial in each cell of a square matrix. For example, put \(z\) in one corner, \(z^2\) in the opposite corner and zeros elsewhere.</p>
+<p>For an ordinary input \(z\), the output is now a matrix. For a matrix input \(A\), each cell becomes an entire block. In our example, putting the two-by-two matrix above into the formula gives a four-by-four matrix. One block is \(A\), and the other three are zero because \(A^2=0\).</p>
+<p><a href="https://github.com/openai/math/blob/main/preprints/A-direct-proof-of-the-complete-Crouzeix-inequality-September-26-2026/paper.pdf">OpenAI reports the complete Crouzeix inequality</a>. Take the largest norm of the output matrix as \(z\) moves over the same region. Twice this number still suffices for the norm of the whole block matrix, for every size of both tables.</p>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="How many numbers you can choose from a list and its exponentials to avoid polynomial relations.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Schanuel’s Conjecture">
+    <meta property="og:description" content="How many numbers you can choose from a list and its exponentials to avoid polynomial relations.">
+    <meta property="og:url" content="https://jehlp.net/ai-math/schanuels-conjecture/">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/ai-math.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The AI Math Results symbol">
+    <meta name="twitter:card" content="summary">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/ai-math/schanuels-conjecture/">
+    <title>Schanuel’s Conjecture · AI Math Results · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/ai-math.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261009-reading-folio">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261105-math3">
+    <link rel="stylesheet" href="../assets/styles.css?v=20261225-research">
+    <script src="https://jehlp.net/site-theme/v2/components.js?v=20261105-math3" defer></script>
+  </head>
+  <body data-site-tone="blue">
+    <a class="skip-link" href="#explainer">Skip to the explanation</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/ai-math.png" width="32" height="32" alt=""><span class="site-title">AI Math Results</span></div>
+      <nav aria-label="Site links"><a href="../">All results</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="explainer" class="ai-math-shell" tabindex="-1">
+      <article class="prose ai-math-article">
+        <h1>Schanuel’s Conjecture</h1>
+<p>Take two numbers, <math><mn>1</mn></math> and <span class="ai-math-nobreak"><math><msqrt><mn>2</mn></msqrt></math>.</span> You cannot get the second by multiplying the first by a fraction. Yet a simple equation connects them. The square of the second number equals twice the first. Schanuel’s conjecture uses the difference between these two kinds of connection.</p>
+<p>For the first kind, multiply each number on a list by a fraction and add the results. Negative fractions and zero are allowed. Try to make the sum zero, with at least one multiplier different from zero. For <math><mn>2</mn></math> and <span class="ai-math-nobreak"><math><mn>3</mn></math>,</span> you can do this because <span class="ai-math-nobreak"><math><mrow><mn>3</mn><mo>×</mo><mn>2</mn><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>×</mo><mn>3</mn><mo>=</mo><mn>0</mn></mrow></math>.</span></p>
+<p>If you cannot do it, call the numbers <dfn>linearly independent</dfn> over the fractions. The pair <math><mn>1</mn></math> and <math><msqrt><mn>2</mn></msqrt></math> passes this test. The pair <math><mn>2</mn></math> and <math><mn>3</mn></math> fails it.</p>
+<p>The second test allows many more equations. A <dfn>polynomial</dfn> is a formula that only adds and multiplies numbers and variables. Use one variable per number on the list. All fixed numbers in the formula must be fractions.</p>
+<p>Try to make the polynomial zero when you put in the numbers from your list. Leave out formulas that always give zero, such as <span class="ai-math-nobreak"><math><mrow><mi>x</mi><mo>−</mo><mi>x</mi></mrow></math>.</span> For <math><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow></math> and <span class="ai-math-nobreak"><math><mrow><mi>y</mi><mo>=</mo><msqrt><mn>2</mn></msqrt></mrow></math>,</span> the polynomial <math><mrow><msup><mi>y</mi><mn class="tml-sml-pad">2</mn></msup><mo>−</mo><mn>2</mn><mi>x</mi></mrow></math> gives zero. So this pair fails the second test.</p>
+<p>If no such polynomial works, the numbers are <dfn>algebraically independent</dfn> over the fractions. A polynomial can use just one of the variables, so even one number that satisfies an equation can make the list fail.</p>
+<p>To apply the conjecture, make a second list. For each number <math><mi>z</mi></math> on the first list, calculate its <dfn>exponential</dfn>, written <span class="ai-math-nobreak"><math><mrow><mrow><mi>exp</mi><mo>⁡</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>.</span> Start with <span class="ai-math-nobreak"><math><mn>1</mn></math>.</span> At each step, multiply the previous term by <math><mi>z</mi></math> and divide by the step number. Count the steps from <span class="ai-math-nobreak"><math><mn>1</mn></math>.</span></p>
+<div class="ui-equation" data-scroll-region data-scroll-noun="of the formula" aria-label="Formula"><math display="block" class="tml-display" style="display:block math;"><mrow><mrow><mi>exp</mi><mo>⁡</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>1</mn><mo>+</mo><mi>z</mi><mo>+</mo><mfrac><msup><mi>z</mi><mn class="tml-sml-pad">2</mn></msup><mn>2</mn></mfrac><mo>+</mo><mfrac><msup><mi>z</mi><mn class="tml-sml-pad">3</mn></msup><mrow><mn>2</mn><mo>×</mo><mn>3</mn></mrow></mfrac><mo>+</mo><mi>⋯</mi></mrow></math></div>
+<p>The dots mean to continue forever. The exponential is the number the running sum approaches. The special name for <math><mrow><mrow><mi>exp</mi><mo>⁡</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math> is <span class="ai-math-nobreak"><math><mi>e</mi></math>.</span></p>
+<div class="ai-math-margin"><figure class="ai-math-side">
+<div class="table-scroll" data-scroll-region aria-label="First five steps in the sum for e">
+<table class="ui-table">
+<thead><tr><th scope="col">Term</th><th scope="col">Running sum</th></tr></thead>
+<tbody>
+<tr><td><math><mn>1</mn></math></td><td><math><mn>1</mn></math></td></tr>
+<tr><td><math><mn>1</mn></math></td><td><math><mn>2</mn></math></td></tr>
+<tr><td><math><mrow><mn>1</mn><mi>/</mi><mn>2</mn></mrow></math></td><td><math><mrow><mn>5</mn><mi>/</mi><mn>2</mn></mrow></math></td></tr>
+<tr><td><math><mrow><mn>1</mn><mi>/</mi><mn>6</mn></mrow></math></td><td><math><mrow><mn>8</mn><mi>/</mi><mn>3</mn></mrow></math></td></tr>
+<tr><td><math><mrow><mn>1</mn><mi>/</mi><mn>24</mn></mrow></math></td><td><math><mrow><mn>65</mn><mi>/</mi><mn>24</mn></mrow></math></td></tr>
+</tbody>
+</table>
+</div>
+<figcaption>For <span class="ai-math-nobreak"><math><mi>e</mi></math>,</span> each step divides the previous term by the next counting number.</figcaption>
+</figure>
+<nav class="ai-math-more" data-pagefind-ignore aria-label="More in number theory">
+    <strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4 4 20M15 4l-3 16M2 10l18-2M1 16l18-2"/></svg>More in number theory</strong>
+    <a href="../strong-bombieri-lang/"><span>Strong Bombieri–Lang Conjecture</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../tate-divisors/"><span>Tate Conjecture for Divisors</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../tate-shafarevich/"><span>Tate–Shafarevich Groups</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+  </nav></div>
+<p>The starting list can even contain complex numbers. A <dfn>complex number</dfn> has the form <span class="ai-math-nobreak"><math><mrow><mi>a</mi><mo>+</mo><mi>b</mi><mi>i</mi></mrow></math>,</span> where <span class="ai-math-nobreak"><math><mrow><msup><mi>i</mi><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow></math>.</span> It is a point on a flat map, with <math><mi>a</mi></math> across and <math><mi>b</mi></math> up. The same sum gives its exponential.</p>
+<p>OpenAI <a href="https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf">reports a proof of Schanuel’s conjecture</a>. Start with any finite list of linearly independent numbers. From the two lists together you can choose as many algebraically independent numbers as you started with.</p>
+<p>Start again with <math><mn>1</mn></math> and <span class="ai-math-nobreak"><math><msqrt><mn>2</mn></msqrt></math>.</span> The new list contains <math><mi>e</mi></math> and <span class="ai-math-nobreak"><math><mrow><mrow><mi>exp</mi><mo>⁡</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>.</span> You need two numbers that pass the second test together. Neither original number can qualify, since <math><mn>1</mn></math> solves <math><mrow><mi>x</mi><mo>−</mo><mn>1</mn><mo>=</mo><mn>0</mn></mrow></math> and <math><msqrt><mn>2</mn></msqrt></math> solves <span class="ai-math-nobreak"><math><mrow><msup><mi>x</mi><mn class="tml-sml-pad">2</mn></msup><mo>−</mo><mn>2</mn><mo>=</mo><mn>0</mn></mrow></math>.</span> The conjecture says the two new numbers pass together.</p>
+<p>The paper also reports that <math><mi>e</mi></math> and <math><mi>π</mi></math> pass the second test together. The Greek letter <span class="ai-math-nobreak"><math><mi>π</mi></math>,</span> or pi, stands for the distance around a circle divided by its diameter. Andrew Sutherland <a href="https://math.mit.edu/~drew/schanuel/#AlgebraicIndependenceEPi">reports successful checks of their algebraic independence</a> in Lean, a computer program that checks each step of a proof.</p>
+      </article>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+<p>Cut the surface of a globe along the equator. Each half has a circular rim. Put those rims back together, point by point, and the two halves form a sphere again. The result includes the entire surface and none of the solid ball inside.</p>
+<p>Two numbers fix a location on most of the globe. One gives the latitude, the other the longitude. Near either pole we can use a different map, with the pole at its center. A sphere like this has two dimensions because each small patch needs two numbers.</p>
+<p>There is another way to specify the same location. In three dimensions, a point is a list of three numbers. Put the center at zero and give the globe radius 1. Its surface consists of the points for which the squares of the three numbers add to 1. The point \((3/5,4/5,0)\) qualifies because \(9/25+16/25=1\).</p>
+<p>Use five numbers instead, with the same rule about their squares. The result is the standard <dfn>four-sphere</dfn>. Near the point \((0,0,0,0,1)\), we can choose the first four numbers freely, provided they stay close to zero. The last number must be the positive square root of what remains of 1. So each small patch needs just four numbers.</p>
+<p>Now consider two ways to match points between spaces. In both, every point has exactly one partner in the other space. For a <dfn>continuous</dfn> match, pick any point and its partner. By staying sufficiently close to the point, we can stay as close as we want to its partner. We require this in both directions.</p>
+<p>A <dfn>smooth</dfn> match asks more. In local maps, we can measure how fast the partner moves as we change each number. We can measure how fast those rates change, and repeat this as often as we like. All these rates must vary continuously. The same rule applies on the way back. A space is smooth when its local maps fit together smoothly wherever they overlap.</p>
+<figure class="ai-math-side">
+<div class="table-scroll" data-scroll-region aria-label="Distances from zero before and after cubing">
+<table class="ui-table">
+<thead><tr><th scope="col">Start</th><th scope="col">Cube</th><th scope="col">Stretch on return</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>1/2</td><td>1/8</td><td>4</td></tr>
+<tr><td>1/4</td><td>1/64</td><td>16</td></tr>
+<tr><td>1/8</td><td>1/512</td><td>64</td></tr>
+</tbody>
+</table>
+</div>
+<figcaption>Divide the starting distance by its cube to get the stretch on the way back.</figcaption>
+</figure>
+<p>Even on a line, the return trip matters. Match each number \(x\) with its cube \(x^3\). On the way back, the interval from 0 to \(1/8\) stretches to the interval from 0 to \(1/2\). That is a factor of 4. Each time we halve the starting distance, the stretch grows fourfold. The return trip has no finite rate at zero.</p>
+<p>That particular match fails, but the line still has a smooth match with itself. Just pair every number with the same number. To rule out a smooth match between two spaces, we must rule out every possible pairing.</p>
+<p>The <dfn>smooth four-dimensional Poincaré conjecture</dfn> says that a smooth space matching the standard four-sphere continuously in both directions also admits a smooth match. <a href="https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf">OpenAI reports a counterexample</a>. Such a space is called an <dfn>exotic four-sphere</dfn>.</p>
+<p><a href="https://github.com/openai/math/blob/main/lean/docs/381.md">OpenAI</a> and <a href="https://github.com/manolesc/ExoticFourSphere">Levent Alpöge at Anthropic</a> gave separate arguments in Lean, a computer program that checks each step of a proof. <a href="https://math.mit.edu/~drew/exotic4sphere/">Andrew Sutherland reports that both passed his checks</a>. Those checks cover the existence of an exotic four-sphere.</p>
+<p>A <a href="https://github.com/openai/math/blob/main/preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/paper.pdf">second OpenAI paper reports infinitely many examples</a>. Even though all match the standard four-sphere continuously, no two of them match each other smoothly.</p>

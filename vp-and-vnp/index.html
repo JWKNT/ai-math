@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="The ways to order lunch illustrate when a long sum has a short formula. Two AI labs report that some families have no short arithmetic circuit.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="VP and VNP">
+    <meta property="og:description" content="The ways to order lunch illustrate when a long sum has a short formula. Two AI labs report that some families have no short arithmetic circuit.">
+    <meta property="og:url" content="https://jehlp.net/ai-math/vp-and-vnp/">
+    <meta property="og:site_name" content="jehlp.net">
+    <meta property="og:image" content="https://jehlp.net/site-theme/v2/cards/ai-math.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="The AI Math Results symbol">
+    <meta name="twitter:card" content="summary">
+    <meta name="theme-color" content="#fbfaf7">
+    <link rel="canonical" href="https://jehlp.net/ai-math/vp-and-vnp/">
+    <title>VP and VNP · AI Math Results · jehlp.net</title>
+    <link rel="icon" href="https://jehlp.net/site-theme/v2/favicons/ai-math.png" type="image/png">
+    <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261009-reading-folio">
+    <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261105-math3">
+    <link rel="stylesheet" href="../assets/styles.css?v=20261225-research">
+    <script src="https://jehlp.net/site-theme/v2/components.js?v=20261105-math3" defer></script>
+  </head>
+  <body data-site-tone="blue">
+    <a class="skip-link" href="#explainer">Skip to the explanation</a>
+    <header class="site-header site-header--identity">
+      <div class="site-brand"><img class="site-mark" src="https://jehlp.net/site-theme/v2/marks/ai-math.png" width="32" height="32" alt=""><span class="site-title">AI Math Results</span></div>
+      <nav aria-label="Site links"><a href="../">All results</a><span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme" aria-pressed="false">◐</button></span></nav>
+    </header>
+    <main id="explainer" class="ai-math-shell" tabindex="-1">
+      <article class="prose ai-math-article">
+        <h1>VP and VNP</h1>
+<p>A café offers a sandwich and a drink. It has 2 kinds of roll and 3 kinds of wrap. The drinks are 3 kinds of juice and 4 kinds of tea. A customer can choose any sandwich with any drink.</p>
+<p>One way to count the possible orders separates them into four groups. The 2 rolls and 3 juices give 6 orders. The rolls and teas give 8 more. The two groups with wraps give 9 and 12. Adding the four counts gives 35.</p>
+<div class="ai-math-margin"><figure class="ai-math-side">
+<div class="table-scroll" data-scroll-region aria-label="Lunch orders by type of sandwich and drink">
+<table class="ui-table">
+<thead><tr><th scope="col">Choice</th><th scope="col">Order</th><th scope="col">Count</th></tr></thead>
+<tbody>
+<tr><td>00</td><td>Roll and juice</td><td>6</td></tr>
+<tr><td>01</td><td>Roll and tea</td><td>8</td></tr>
+<tr><td>10</td><td>Wrap and juice</td><td>9</td></tr>
+<tr><td>11</td><td>Wrap and tea</td><td>12</td></tr>
+</tbody>
+</table>
+</div>
+<figcaption>The first digit selects a type of sandwich. The second selects a type of drink.</figcaption>
+</figure>
+<nav class="ai-math-more" data-pagefind-ignore aria-label="More in algebra">
+    <strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3H2v18h3M19 3h3v18h-3M7 8h4m-2-2v4m5-2h4M7 16h4m3 0h4m-2-2v4"/></svg>More in algebra</strong>
+    <a href="../z-diophantine-in-q/"><span><span class="ui-math-char">ℤ</span> is Diophantine in <span class="ui-math-char">ℚ</span></span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../birch-swinnerton-dyer/"><span>Birch and Swinnerton-Dyer Conjecture</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../connes-rigidity/"><span>Connes Rigidity Conjecture</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+  </nav></div>
+<p>A shorter count adds the kinds of sandwich and the kinds of drink separately. That gives <math><mrow><mn>2</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>5</mn></mrow></math> sandwiches and <math><mrow><mn>3</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>7</mn></mrow></math> drinks. There are <math><mrow><mn>5</mn><mo>×</mo><mn>7</mn><mo>=</mo><mn>35</mn></mrow></math> orders.</p>
+<p>Let <math><mrow><mi>a</mi><mo separator="true">,</mo><mi>b</mi><mo separator="true">,</mo><mi>c</mi><mo separator="true">,</mo><mi>d</mi></mrow></math> stand for the four counts on the menu, in order. The two calculations agree for every menu because</p>
+<div class="ui-equation" data-scroll-region data-scroll-noun="of the formula" aria-label="Formula"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>a</mi><mi>c</mi><mo>+</mo><mi>a</mi><mi>d</mi><mo>+</mo><mi>b</mi><mi>c</mi><mo>+</mo><mi>b</mi><mi>d</mi><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>c</mi><mo>+</mo><mi>d</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>.</mi></mrow></math></div>
+<p>A <dfn>polynomial</dfn> is a formula that only adds and multiplies numbers and variables. Both sides give the same polynomial. Subtraction fits the definition because multiplying by <math><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow></math> changes a sign. Its <dfn>degree</dfn> is the largest number of variable factors in a term after expansion. Here the degree is 2. A repeated factor counts each time, so <math><msup><mi>a</mi><mn>3</mn></msup></math> has degree 3.</p>
+<p>Now let a meal have <math><mi>n</mi></math> courses, with two groups of options for each course. This gives a family of polynomials, one for each <span class="ai-math-nobreak"><math><mi>n</mi></math>.</span> Each polynomial has <math><mrow><mn>2</mn><mi>n</mi></mrow></math> variables and degree <span class="ai-math-nobreak"><math><mi>n</mi></math>.</span> Each choice of groups needs <math><mi>n</mi></math> digits, each 0 or 1. Such a digit is a <dfn>bit</dfn>. Ten courses give <math><mrow><msup><mn>2</mn><mn>10</mn></msup><mo>=</mo><mn>1,024</mn></mrow></math> choices of groups.</p>
+<p>An <dfn>arithmetic circuit</dfn> is a list of steps that add, subtract or multiply two quantities. A step can use variables, fixed numbers and previous results. The list must give the required polynomial exactly. The short count for <math><mi>n</mi></math> courses uses <math><mi>n</mi></math> additions and <math><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></math> multiplications. Ten courses take just 19 steps.</p>
+<p>The classes <dfn>VP</dfn> and <dfn>VNP</dfn> contain families of polynomials. In both classes, a fixed polynomial in <math><mi>n</mi></math> limits the degree and the number of variables. For VP, a polynomial in <math><mi>n</mi></math> must also limit the number of circuit steps. The circuit can change with <span class="ai-math-nobreak"><math><mi>n</mi></math>.</span> The menu family belongs to VP.</p>
+<p>VNP allows one more operation. A circuit of the kind allowed in VP also takes a list of extra bits. A polynomial in <math><mi>n</mi></math> limits the length of that list. The new polynomial is the sum of the circuit’s outputs over all settings of the bits. The menu table gives a small example of such a sum. With no extra bits there is just one output, so VNP includes VP.</p>
+<p><a href="https://github.com/openai/math/blob/main/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf">OpenAI</a> and <a href="https://github.com/anthropics/formal-math/tree/main/vp-vnp">Anthropic</a> each report that some families in VNP lie outside VP. For those families, no short arithmetic circuit can replace the whole sum as it did for lunch. The claim concerns exact formulas, even if circuits can use any fixed numbers on the number line. The separate question called P versus NP concerns problems with yes or no answers.</p>
+<p><a href="https://github.com/openai/math/blob/main/lean/docs/379.md">OpenAI describes the result in Lean</a>, a computer program that checks each step of a proof. Anthropic credits its model Claude with a separate argument. It reports that no human mathematician has checked that argument.</p>
+      </article>
+    </main>
+  </body>
+</html>

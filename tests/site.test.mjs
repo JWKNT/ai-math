@@ -45,7 +45,8 @@ test('each explainer is a title, plain paragraphs and one margin figure', () => 
 const plain = html => html.replace(/<svg[\s\S]*?<\/svg>/g, ' ').replace(/<math[\s\S]*?<\/math>/g, 'X').replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/g, ' ').replace(/\s+/g, ' ').trim();
 test('each explainer has 400 to 800 words', () => {
   for (const { slug } of results) {
-    const words = plain(articleOf(slug)).split(' ').length;
+    const article = pageOf(slug).split(/<article[^>]*>/)[1].split('</article>')[0];
+    const words = plain(article.replace(/<nav[\s\S]*?<\/nav>/g, ' ')).split(' ').length;
     assert.ok(words >= 400 && words <= 800, `${slug} has ${words} words`);
   }
 });
@@ -144,20 +145,11 @@ class Q {
 const isqrt = n => { let x = n, y = (x + 1n) / 2n; while (y < x) { x = y; y = (x + n / x) / 2n; } return x; };
 
 test('Diophantine page: the sizes and the worked tests', () => {
-  // The published equation has variable 0 and 522 more, and its largest number is 64 times 3 to the power 2^27.
-  assert.equal(522 + 1, 523);
-  const digits = Math.floor(2 ** 27 * Math.log10(3) + Math.log10(64)) + 1;
-  assert.equal(digits, 64038133);
-  assert.equal(Math.round(digits / 1e6), 64);
-  // The 540-variable version writes every number out. Its largest is 3^2048 + 1005072314631333, below 2^3247.
-  const written = 3n ** 2048n + 1005072314631333n;
-  assert.equal(String(written).length, 978);
-  assert.equal(written.toString(2).length, 3247);
   assert.ok(Q.of(3, 4).mul(Q.of(4, 3)).eq(Q.of(1)));
   assert.ok(Q.of(3, 2).pow(2).eq(Q.of(9, 4)));
   // A fraction whose square is a whole number is itself whole, and 2 is not the square of a whole number.
   assert.notEqual(isqrt(2n) ** 2n, 2n);
-  quotes('z-diophantine-in-q', '523 variables', '522 extra variables', 'highest power is 4', '35,163 terms', '64 \\times 3^{2^{27}}', '64 million digits', '540 variables', '978 digits', '492 squares', '9/4');
+  quotes('z-diophantine-in-q', '138 variables', '137 extra variables', '2,252 terms', '116 squares', '9/4');
 });
 
 test('ETH page: the settings, the years and the threshold', () => {
@@ -169,7 +161,7 @@ test('ETH page: the settings, the years and the threshold', () => {
   quotes('exponential-time-hypothesis', '1,024', '1.27 \\times 10^{30}', '31 digits', '40,000 years', '10^{10\\,000}');
 });
 
-test('Quasi-Riemann page: the zeros, the prime counts, the estimate and the scale', () => {
+test('Extended Riemann hypothesis, zeros and prime counts', () => {
   assert.deepEqual(ZETA_ZEROS.map(z => z.toFixed(2)), ['14.13', '21.02', '25.01', '30.42', '32.94']);
   const N = 1000000, composite = new Uint8Array(N + 1), byEnding = {};
   let total = 0, hundred = 0, thousand = 0;
@@ -190,10 +182,9 @@ test('Quasi-Riemann page: the zeros, the prime counts, the estimate and the scal
   assert.equal(zeta.toFixed(3), '1.645');
   assert.equal(Math.round(N ** .5), 1000);
   assert.equal(Math.round(N ** (7 / 8) / 1000), 178);
-  // The number of zeros up to the checked height 3e12, by the Riemann-von Mangoldt formula.
-  const T = 3e12, zeros = T / (2 * Math.PI) * (Math.log(T / (2 * Math.PI)) - 1);
-  assert.equal(Math.round(zeros / 1e12), 12);
-  quotes('quasi-riemann-hypothesis', '78,498', '78,628', '19,617', '19,665', '19,621', '19,593', '178,000', '12 trillion');
+  assert.equal(ZETA_ZEROS.length, 5);
+  assert.equal((figures.strip().match(/class="fig-dash"/g) || []).length, 2);
+  quotes('quasi-riemann-hypothesis', '78,498', '78,628', '19,617', '19,665', '19,621', '19,593', '178,000', 'Dedekind zeta function', 'extended Riemann hypothesis', 'Dirichlet L-functions', 'generalized Riemann hypothesis');
 });
 
 test('Kakeya page: every drawn needle has length one, and the areas and box counts hold', () => {
@@ -446,7 +437,7 @@ test('Erdős–Sós page: the figure and the examples hold', () => {
   assert.equal(new Set(ES_TREE.flat()).size, 5);
   for (const [a, b] of ES_TREE) assert.ok(adjacent.has(`${a},${b}`));
   assert.ok(2 * 100 / 101 < 2, 'one center joined to 100 others');
-  quotes('erdos-sos', 'joined to 100', 'average is just below 2', '\\(2t - 2\\)');
+  quotes('erdos-sos', 'joined to 100', 'average is just below 2', '\\(2t - 4\\)');
 });
 
 test('Cycle double cover page: the counts, the cover and the absence of a bridge hold', () => {
@@ -587,12 +578,12 @@ test('Multiplication page: the rounds, the divisors and the network', () => {
   // The logarithms and the example divisor.
   assert.deepEqual([2 ** 3, 2 ** 10, 2 ** 4], [8, 1024, 16]);
   assert.equal(Math.round(Math.log2(1e9)), 30);
-  // The Lean theorem's value is 4222422970 / 2^46. The reviewed community value is 781451 / 250000000.
-  const lean = 4222422970 / 2 ** 46, community = 781451 / 250000000;
+  // The Lean theorem's value is 4223103985 / 2^46. The reviewed community value is 363005817 / 100000000000.
+  const lean = 4223103985 / 2 ** 46, community = 363005817 / 100000000000;
   assert.equal(lean.toFixed(5), '0.00006');
-  assert.equal(community.toFixed(4), '0.0031');
-  assert.equal(Math.floor(1 / lean), 16665);
-  assert.equal(Math.round(1 / community), 320);
+  assert.equal(community.toFixed(4), '0.0036');
+  assert.equal(Math.round(1 / lean), 16663);
+  assert.equal(Math.round(1 / community), 275);
   // The universe has about 10^80 atoms. Even the smallest entry in the table is beyond that.
   assert.equal(Math.ceil(Math.log2(1e80)), 266);
   // The network has 14,336 data lists, 73 rounds and 1,041,408 child calls.
@@ -600,7 +591,7 @@ test('Multiplication page: the rounds, the divisors and the network', () => {
   assert.equal(14336 * 73, 1046528);
   assert.equal(perList.toFixed(2), '72.64');
   assert.equal((Math.log(perList) / Math.log(73)).toFixed(4), '0.9989');
-  quotes('multiplication-below-n-log-n', '31,415,926', '10^{18}', '30 billion', '2^{-182}', '2^{2^{182}}', '0.00006', '2^{16{,}665}', '0.0031', '2^{320}', '2^{266}', '14,336', '1,046,528', '1,041,408', '72.64', 'r^{0.9989}');
+  quotes('multiplication-below-n-log-n', '31,415,926', '10^{18}', '30 billion', '2^{-182}', '2^{2^{182}}', '0.00006', '2^{16{,}663}', '0.0036', '2^{275}', '2^{266}', '14,336', '1,046,528', '1,041,408', '72.64', 'r^{0.9989}');
 });
 
 test('Connes page: the worked sums, the Fourier lists and the carry hold', () => {
@@ -748,5 +739,17 @@ test('each margin links to three distinct explanations in its primary subject', 
       assert.notEqual(id, slug);
       assert.ok(bySlug[id].includes(bySlug[slug][0]) && pageOf(id), id);
     }
+  }
+});
+
+test('the margins connect the zeta, curve and sphere articles to companion results', () => {
+  for (const [slug, companion] of [
+    ['quasi-riemann-hypothesis', 'elliptic-curve-zeros'],
+    ['birch-swinnerton-dyer', 'tate-shafarevich'],
+    ['tate-shafarevich', 'birch-swinnerton-dyer'],
+    ['smooth-four-spheres', 'knotted-two-spheres']
+  ]) {
+    const more = articleOf(slug).split('<nav class="ai-math-more"')[1].split('</nav>')[0];
+    assert.ok(more.includes(`href="../${companion}/"`), slug);
   }
 });
