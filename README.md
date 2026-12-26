@@ -7,7 +7,7 @@ What each AI mathematics result means, in plain language and without the proof, 
 ## Add a result
 
 Append an entry to `data/results.json` and write its body in `content/<slug>.html`.
-Follow the `jehlp-math-explainer` skill in site-theme.
+The build sorts the index alphabetically by title. Follow the `jehlp-math-explainer` skill in site-theme.
 
 A body is plain paragraphs and one `ai-math-side` figure or table for the margin, in 400 to 800 words.
 It uses the baseline in the skill and defines every other term at first use, in the standard words

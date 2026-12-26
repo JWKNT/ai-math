@@ -16,9 +16,11 @@ test('the committed pages are the deterministic build of the data and bodies', a
   assert.deepEqual(pages, renderAiMath(results, bodies));
 });
 
-test('the landing page is a list of titles and nothing else', () => {
+test('the landing page lists every title in alphabetical order', () => {
   const landing = pages[0][1], main = landing.split('<main')[1];
-  assert.deepEqual([...landing.matchAll(/<a class="ai-math-result" href="([^"]+)\/">/g)].map(m => m[1]), results.map(r => r.slug));
+  const ordered = [...results].sort((a, b) => a.title.localeCompare(b.title, 'en', { sensitivity: 'base' }));
+  assert.ok(ordered.findIndex(r => r.slug === 'aaronson-ambainis') < ordered.findIndex(r => r.slug === 'z-diophantine-in-q'));
+  assert.deepEqual([...landing.matchAll(/<a class="ai-math-result" href="([^"]+)\/">/g)].map(m => m[1]), ordered.map(r => r.slug));
   assert.match(landing, /<link rel="canonical" href="https:\/\/jehlp\.net\/ai-math\/">/);
   assert.match(landing, /<h1 class="site-title">AI Math Results<\/h1>/);
   assert.match(landing, /href="assets\/styles\.css\?v=/);
