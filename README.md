@@ -33,3 +33,7 @@ the `jehlp.net` domain of `JWKNT.github.io`. The homepage directory links to thi
 crawl follows the links on the landing page.
 
 The history before the move is in `JWKNT/JWKNT.github.io`.
+
+On wide screens, a subject view shows the figure or table from each explanation.
+The full list stays compact. Keep the example inside the single margin figure,
+before its caption. The index reuses that markup during the build.

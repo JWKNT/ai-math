@@ -725,3 +725,14 @@ test('the subject controls cover the full index without repeating any title', as
     assert.ok(css.includes(`[value="${name}"]:checked) + ul li:not([data-subjects*="${name}"])`));
   }
 });
+
+test('subject previews reuse the exact diagram or table from each explanation', () => {
+  const items = [...pages[0][1].matchAll(/<li data-subjects="[^"]*"><a class="ai-math-result" href="([^"]+)\/">([\s\S]*?)<\/li>/g)];
+  assert.equal(items.length, results.length);
+  for (const [,slug,item] of items) {
+    const figure = articleOf(slug).split('<figure class="ai-math-side">')[1].split('</figure>')[0];
+    const visual = figure.match(/<svg\b[\s\S]*?<\/svg>|<table\b[\s\S]*?<\/table>/)[0];
+    assert.ok(item.includes(visual), slug);
+    assert.doesNotMatch(item, /data-scroll-region|<figcaption/);
+  }
+});

@@ -119,3 +119,34 @@
 }
 .ai-math-result { min-width: 0; overflow-wrap: anywhere; }
 @media print { .subject-filter label:not(:has(:checked)) { display:none; } }
+
+/* Keep the full index compact. In a smaller subject list the example helps
+   distinguish similar titles and provides a larger link target. */
+.result-example { display: none; }
+@media screen {
+  @container math-page (min-width: 44rem) {
+    .subject-filter:has(input:checked:not([value=""])) + .ai-math-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+      gap: 1rem 2.5rem;
+    }
+    .ai-math-list li:has(.result-example) { min-width: 0; position: relative; }
+    .subject-filter:has(input:checked:not([value=""])) + ul .result-example {
+      display: grid;
+      place-items: center;
+      min-height: 13.5rem;
+      padding: .5rem 0 1.25rem;
+      color: var(--ink);
+      pointer-events: none;
+    }
+    .subject-filter:has(input:checked:not([value=""])) + ul .ai-math-result::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+    }
+    .result-example svg { width: 100%; max-width: 20rem; height: 12rem; }
+    .result-example .table-scroll { width: 100%; max-width: 100%; margin: 0; }
+    .result-example table { width: 100%; font: var(--text-ui)/1.45 var(--ui); }
+    .result-example :is(th, td) { padding: .4rem; }
+  }
+}
