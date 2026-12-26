@@ -774,3 +774,17 @@ test('the index pairs each title with its own primary subject and optional summa
     assert.ok(row.includes(`<span class="result-summary">${mathChars(result.description)}</span>`), result.slug);
   }
 });
+
+test('each related link uses its own description from the main index', () => {
+  const index = pages[0][1];
+  for (const { slug } of results) {
+    const more = articleOf(slug).split('<nav class="ai-math-more"')[1].split('</nav>')[0];
+    assert.match(more, /data-pagefind-ignore/);
+    const items = [...more.matchAll(/href="\.\.\/([^/]+)\/".*?class="companion-summary">(.+)<\/span><\/span><span class="ui-link-arrow"/g)];
+    assert.equal(items.length, 3, slug);
+    for (const [, id, summary] of items) {
+      const entry = index.split('class="ai-math-result" href="' + id + '/"')[1].split('</a>')[0];
+      assert.ok(entry.includes('<span class="result-summary">' + summary + '</span>'), id);
+    }
+  }
+});

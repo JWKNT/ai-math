@@ -21,7 +21,7 @@
     <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
     <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261009-reading-folio">
     <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261105-math3">
-    <link rel="stylesheet" href="../assets/styles.css?v=20261226-summaries">
+    <link rel="stylesheet" href="../assets/styles.css?v=20261226-companions">
     <script src="https://jehlp.net/site-theme/v2/components.js?v=20261105-math3" defer></script>
   </head>
   <body data-site-tone="blue">
@@ -45,9 +45,9 @@
 </figure>
 <nav class="ai-math-more" data-pagefind-ignore aria-label="More in computation">
     <strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h5v14H2zM12 5v14M10 19h4M10 7l2-2M17 5h5v14h-5z"/></svg>More in computation</strong>
-    <a href="../all-pairs-shortest-paths/"><span>All-Pairs Shortest Paths</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
-<a href="../exponential-time-hypothesis/"><span>Exponential Time Hypothesis</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
-<a href="../finite-fourier-transforms/"><span>Finite Fourier Transforms</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+    <a href="../all-pairs-shortest-paths/"><span><span class="companion-title">All-Pairs Shortest Paths</span><span class="companion-summary">Why all-pairs shortest paths was stuck at about n³ steps, and the method that beats it.</span></span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../exponential-time-hypothesis/"><span><span class="companion-title">Exponential Time Hypothesis</span><span class="companion-summary">What the Exponential Time Hypothesis says, and what a method that refutes it means.</span></span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../finite-fourier-transforms/"><span><span class="companion-title">Finite Fourier Transforms</span><span class="companion-summary">Four gate counts at a park show how a change of signs can give a total and three comparisons.</span></span><span class="ui-link-arrow" aria-hidden="true"></span></a>
   </nav></div>
 <p>With <math><mi>N</mi></math> bits instead of 3, each bit has influence <math><mrow><mn>1</mn><mi>/</mi><msup><mi>N</mi><mn class="tml-med-pad">2</mn></msup></mrow></math> and the variance is <span class="ai-math-nobreak"><math><mrow><mn>1</mn><mi>/</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mi>N</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>.</span> For <span class="ai-math-nobreak"><math><mrow><mi>N</mi><mo>=</mo><mn>100</mn></mrow></math>,</span> each influence is only 0.0001, and the variance is also small, 0.0025. For every <span class="ai-math-nobreak"><math><mi>N</mi></math>,</span> the influence is 16 times the square of the variance. So a polynomial that spreads its work over many bits makes each bit weak, but it also makes its value nearly fixed.</p>
 <p>The <dfn>Aaronson–Ambainis conjecture</dfn> says that this is true for every polynomial of this kind. Suppose <math><mi>p</mi></math> has degree at most <span class="ai-math-nobreak"><math><mi>d</mi></math>,</span> values between 0 and 1, and variance at least <span class="ai-math-nobreak"><math><mi>ε</mi></math>.</span> Then some bit has influence at least <span class="ai-math-nobreak"><math><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>ε</mi><mi>/</mi><mi>d</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>C</mi></msup></math>,</span> for a fixed number <span class="ai-math-nobreak"><math><mi>C</mi></math>,</span> whatever the length of the list. An ordinary computer can query that bit, fix it and repeat. Aaronson and Ambainis showed that this predicts the quantum chance of yes on most lists, with a fixed power of <math><mi>T</mi></math> queries.</p>

@@ -21,7 +21,7 @@
     <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
     <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261009-reading-folio">
     <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css?v=20261105-math3">
-    <link rel="stylesheet" href="../assets/styles.css?v=20261226-summaries">
+    <link rel="stylesheet" href="../assets/styles.css?v=20261226-companions">
     <script src="https://jehlp.net/site-theme/v2/components.js?v=20261105-math3" defer></script>
   </head>
   <body data-site-tone="blue">
@@ -41,9 +41,9 @@
 </figure>
 <nav class="ai-math-more" data-pagefind-ignore aria-label="More in computation">
     <strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h5v14H2zM12 5v14M10 19h4M10 7l2-2M17 5h5v14h-5z"/></svg>More in computation</strong>
-    <a href="../finite-fourier-transforms/"><span>Finite Fourier Transforms</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
-<a href="../quantum-parallel-repetition/"><span>Quantum Parallel Repetition</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
-<a href="../strongly-polynomial-linear-programming/"><span>Strongly Polynomial Linear Programming</span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+    <a href="../finite-fourier-transforms/"><span><span class="companion-title">Finite Fourier Transforms</span><span class="companion-summary">Four gate counts at a park show how a change of signs can give a total and three comparisons.</span></span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../quantum-parallel-repetition/"><span><span class="companion-title">Quantum Parallel Repetition</span><span class="companion-summary">What happens to a two-player game with entanglement when the players must win many rounds at once.</span></span><span class="ui-link-arrow" aria-hidden="true"></span></a>
+<a href="../strongly-polynomial-linear-programming/"><span><span class="companion-title">Strongly Polynomial Linear Programming</span><span class="companion-summary">Two inks and two shades of green explain the difference between counting constraints and counting digits.</span></span><span class="ui-link-arrow" aria-hidden="true"></span></a>
   </nav></div>
 <p>Each time the list doubles, it needs one more round. So <math><mi>n</mi></math> digits need about <math><mrow><mrow><mi>log</mi><mo>⁡</mo><mspace width="0.1667em"></mspace></mrow><mi>n</mi></mrow></math> rounds. Here <span class="ai-math-nobreak"><math><mrow><mrow><mi>log</mi><mo>⁡</mo><mspace width="0.1667em"></mspace></mrow><mi>n</mi></mrow></math>,</span> the <dfn>logarithm</dfn> of <span class="ai-math-nobreak"><math><mi>n</mi></math>,</span> counts how many times you must double 1 to reach <span class="ai-math-nobreak"><math><mi>n</mi></math>.</span> So <math><mrow><mrow><mi>log</mi><mo>⁡</mo><mspace width="0.1667em"></mspace></mrow><mn>8</mn><mo>=</mo><mn>3</mn></mrow></math> and <span class="ai-math-nobreak"><math><mrow><mrow><mi>log</mi><mo>⁡</mo><mspace width="0.1667em"></mspace></mrow><mn>1,024</mn><mo>=</mo><mn>10</mn></mrow></math>,</span> and the logarithm of a billion is about 30.</p>
 <p>Each round passes over all <math><mi>n</mi></math> digits, so the method takes about <math><mrow><mi>n</mi><mrow><mspace width="0.1667em"></mspace><mi>log</mi><mo>⁡</mo><mspace width="0.1667em"></mspace></mrow><mi>n</mi></mrow></math> steps. With a billion digits, that is about 30 billion steps. A count like this leaves out a fixed multiplier.</p>

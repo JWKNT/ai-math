@@ -37,7 +37,7 @@
   .ai-math-article > h1 { grid-column: 1 / -1; }
   .ai-math-article > .ai-math-margin { grid-column: 2; grid-row: 2 / span 40; align-self: start; margin: .3rem 0 1rem; }
 }
-@media (min-height: 40rem) {
+@media (min-height: 53rem) {
  @container math-page (min-width: 54rem) {
   .ai-math-article > .ai-math-margin { position: sticky; top: 1.25rem; }
  }
@@ -52,11 +52,21 @@
 }
 
 .ai-math-margin .ai-math-side { margin-block: 0; }
-.ai-math-more { margin-top: 2rem; border-top: 1px solid var(--line-strong); font: 1rem/1.4 var(--ui); }
+.ai-math-more { margin-top: 1.65rem; border-top: 1px solid var(--line-strong); font: 1rem/1.4 var(--ui); }
 .ai-math-more strong { display: flex; align-items: center; gap: .55rem; font: 700 1.075rem/1.4 var(--display); margin: 1rem 0 .4rem; }
 .ai-math-more a { display: flex; align-items: baseline; justify-content: space-between; gap: .75rem; padding: .6rem 0; border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; }
-.ai-math-more .ui-link-arrow { color: var(--muted); }
-.ai-math-more a:is(:hover,:focus-visible) { color: var(--blue); text-decoration: underline; text-underline-offset: .2em; }
+.ai-math-more .ui-link-arrow { color: var(--muted); flex-shrink: 0; }
+.companion-title { font: 700 1.05rem/1.3 var(--display); }
+.companion-summary {
+  display: block;
+  margin-top: .24rem;
+  color: var(--muted-strong);
+  font: 1rem/1.4 var(--reading);
+  text-align: start;
+  text-wrap: pretty;
+}
+.ai-math-more a:is(:hover,:focus-visible) .companion-title { text-decoration: underline; text-underline-offset: .2em; }
+.ai-math-more a:is(:hover,:focus-visible) { color: var(--blue); }
 @container math-page (max-width: 53.99rem) {
   .ai-math-article { display: flex; flex-direction: column; }
   .ai-math-margin { display: contents; }
