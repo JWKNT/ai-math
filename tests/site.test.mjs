@@ -710,3 +710,18 @@ test('figures are named, stay on theme tokens and contain no raw color', async (
   }
   for (const name of Object.keys(figures)) assert.ok(Object.values(bodies).some(body => body.includes(`{{fig:${name}}}`)), `${name} is unused`);
 });
+
+test('the subject controls cover the full index without repeating any title', async () => {
+  const { subjects, bySlug } = await import('../lib/subjects.mjs');
+  const names = subjects.map(([name]) => name);
+  assert.deepEqual(Object.keys(bySlug).sort(), results.map(r => r.slug).sort());
+  for (const topics of Object.values(bySlug)) {
+    assert.ok(topics.length && topics.every(name => names.includes(name)));
+  }
+  assert.equal((pages[0][1].match(/data-subjects=/g) || []).length, results.length);
+  const css = await readFile(new URL('assets/styles.css', root), 'utf8');
+  for (const name of names) {
+    assert.ok(pages[0][1].includes(`name="subject" value="${name}"`));
+    assert.ok(css.includes(`[value="${name}"]:checked) + ul li:not([data-subjects*="${name}"])`));
+  }
+});

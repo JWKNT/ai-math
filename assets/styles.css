@@ -81,3 +81,41 @@
   .ai-math-article > .ai-math-side { position: static; margin: 1rem 0; }
   .ai-math-side svg { max-width: 22rem; }
 }
+
+/* Native radio buttons preserve arrow-key navigation and work without scripts. */
+.subject-filter { display:none; min-width:0; border:0; padding:0; }
+@supports selector(:has(*)) {
+.subject-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .4rem clamp(1rem, 2vw, 2rem);
+  margin: -.5rem 0 1rem;
+  border-bottom: 1px solid var(--line-strong);
+}
+.subject-filter label {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  color: var(--muted-strong);
+  font: 1rem/1.4 var(--ui);
+  padding: .5rem 0 .65rem;
+  cursor: pointer;
+}
+.subject-filter svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: var(--blue); stroke-width: 1.45; stroke-linecap: round; stroke-linejoin: round; }
+.subject-filter label:hover { color: var(--blue); border-color: var(--line-strong); }
+.subject-filter label:has(:checked) { color: var(--ink); border-color: var(--ink); }
+.subject-filter label:has(:focus-visible) { outline:2px solid var(--blue); outline-offset:2px; }
+.subject-filter:has([value="Algebra"]:checked) + ul li:not([data-subjects*="Algebra"]),
+.subject-filter:has([value="Analysis"]:checked) + ul li:not([data-subjects*="Analysis"]),
+.subject-filter:has([value="Computation"]:checked) + ul li:not([data-subjects*="Computation"]),
+.subject-filter:has([value="Geometry"]:checked) + ul li:not([data-subjects*="Geometry"]),
+.subject-filter:has([value="Graphs"]:checked) + ul li:not([data-subjects*="Graphs"]),
+.subject-filter:has([value="Number theory"]:checked) + ul li:not([data-subjects*="Number theory"]),
+.subject-filter:has([value="Physics"]:checked) + ul li:not([data-subjects*="Physics"]) { display: none; }
+}
+.ai-math-result { min-width: 0; overflow-wrap: anywhere; }
+@media print { .subject-filter label:not(:has(:checked)) { display:none; } }
